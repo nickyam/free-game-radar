@@ -351,7 +351,7 @@ launchctl kickstart -k gui/$(id -u)/com.thurn.free-game-radar       # run now
 launchctl bootout gui/$(id -u)/com.thurn.free-game-radar            # remove
 ```
 
-A file dropped into `~/Library/LaunchAgents/` is loaded at the next login even without the `bootstrap` call, and a missed 09:15 run starts when the Mac wakes rather than being skipped. The script always exits 0 on a network failure — otherwise launchd reports a failed job for a source that merely timed out, and that noise is what makes people stop reading the log.
+A file dropped into `~/Library/LaunchAgents/` is loaded at the next login even without the `bootstrap` call, and a missed 09:15 run starts when the Mac wakes rather than being skipped. If `bootstrap` answers `Bootstrap failed: 5: Input/output error`, the shell is not in a GUI session — an ssh login or a sandboxed agent shell — so run it from Terminal.app; the plist is already in place and a login loads it either way. The script always exits 0 on a network failure — otherwise launchd reports a failed job for a source that merely timed out, and that noise is what makes people stop reading the log.
 
 ## Build the static pages
 
