@@ -295,7 +295,7 @@ The URLs are pinned by hand rather than scraped from each publisher's `og:image`
 - `wutheringwaves.kurogames.com` renders the whole site client-side and ships `og:image: /favicon.ico`.
 - The PlayStation Store has no wide art for these titles, only 1024×1024 pack tiles.
 
-A rotted pin shows up as `cover 404` in the run report, which is recoverable; a wrong picture on the card is not. When one breaks: open the game's official page, copy the `og:image`, replace the `url`, then rerun `python3 enrich.py --only <id> --refresh`.
+A rotted pin cannot take a picture off the site. When a refetch fails, `resolve_cover` and `steam_cover` fall back to the file already in `assets/covers/`, and the run ends with a `refetch failed, kept stored art` line naming the game. That path is normal rather than exotic: two pins carry a publisher build hash, so they will rot on the next redeploy. When the art itself should change: open the game's official page, copy the `og:image`, replace the `url`, then rerun `python3 enrich.py --only <id> --refresh`. A pin that fails with no file on disk is the only case that reaches the `no cover art` line.
 
 ### The app id map is hand-checked, on purpose
 

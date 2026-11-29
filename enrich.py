@@ -53,6 +53,10 @@ RAW = ROOT / "data" / "raw"
 COVERS = ROOT / "assets" / "covers"
 CACHE = RAW / ".cache" / "enrich"
 
+# Games whose art could not be refetched this run, so the file already on disk was
+# reused. Collected here and reported once at the end instead of per game.
+stale_pins: list[str] = []
+
 SEARCH = "https://steamcommunity.com/actions/SearchApps/{}"
 SPY = "https://steamspy.com/api.php?request=appdetails&appid={}"
 PROTON = "https://www.protondb.com/api/v1/reports/summaries/{}.json"
@@ -293,8 +297,15 @@ def resolve_cover(fetcher: Fetcher, gid: str, source: str | None, refresh: bool)
             return cached
     blob = fetcher.raw(source, ttl=0) if source else None
     saved = save_cover(gid, blob) if blob else None
-    # A pinned URL that has rotted must not wipe art that was already on disk.
-    return saved or (None if refresh else stored_cover(gid))
+    if saved:
+        return saved
+    # A pinned URL that has rotted must not wipe art that was already on disk: the
+    # pin is how a *better* picture gets in, never the only copy of one. Two pins
+    # carry a build hash and will rot, so this path is the normal one, not the edge.
+    kept = stored_cover(gid)
+    if kept:
+        stale_pins.append(gid)
+    return kept
 
 
 def steam_cover(fetcher: Fetcher, gid: str, appid: int, refresh: bool) -> str | None:
@@ -308,7 +319,11 @@ def steam_cover(fetcher: Fetcher, gid: str, appid: int, refresh: bool) -> str | 
             saved = save_cover(gid, blob)
             if saved:
                 return saved
-    return None
+    # Same rule as the pins: a failed refetch keeps whatever is already filed.
+    kept = stored_cover(gid)
+    if kept:
+        stale_pins.append(gid)
+    return kept
 
 
 def build_entry(fetcher: Fetcher, gid: str, appid: int, refresh: bool, cover: str | None) -> dict:
@@ -485,6 +500,11 @@ def main() -> int:
         print(f"empty payload ({len(missed)}): {', '.join(missed)}")
     if no_cover:
         print(f"no cover art ({len(no_cover)}): {', '.join(no_cover)} — check data/cover_sources.json")
+    if stale_pins:
+        print(
+            f"refetch failed, kept stored art ({len(stale_pins)}): {', '.join(sorted(stale_pins))} "
+            "— the pin probably rotted (build hash in the URL); replace it when convenient"
+        )
     return 0
 
 
