@@ -472,6 +472,21 @@ Swap `source` for `null` if the site is ever moved off Git integration.
 
 ## Before launch
 
-- Replace the placeholder contact address in `about.html` and `zh/about.html` (`hello@freegame-radar.example`).
-- Run `python3 build.py --site-url https://your-domain.com` so `sitemap.xml` and `robots.txt` point at the real domain, then submit the sitemap in Google Search Console. The bilingual sitemap is enough — do not submit the two trees separately.
+Done before the first production deploy:
+
+- Contact address is `me@nickyam.com` in both languages (it was a
+  `hello@freegame-radar.example` placeholder in the template).
+- `sitemap.xml` covers 110 URLs with 330 `xhtml:link` alternates, and
+  `robots.txt` points at it — both built with
+  `python3 build.py --site-url https://free-game-radar.pages.dev`.
+
+Still open:
+
+- Submit `https://free-game-radar.pages.dev/sitemap.xml` in Google Search
+  Console. Submit the bilingual sitemap once — do not submit the two trees
+  separately.
 - Add analytics only if you need it; the site ships with no trackers.
+
+**Whenever the domain or build flags change, rebuild before pushing** — the
+committed pages carry absolute canonical, `hreflang` and `og:url`, so a stale
+build will keep advertising the old address.
