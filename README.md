@@ -419,13 +419,53 @@ platform/pc.html            zh/platform/pc.html
 
 ## Deploy to Cloudflare Pages
 
-- Framework preset: **None**
-- Build command: `python3 build.py` (optional — see below)
-- Build output directory: `/` (repository root)
+Live at <https://free-game-radar.pages.dev> — project `free-game-radar` on the
+`renning1989@gmail.com` Cloudflare account, connected to
+`github.com/nickyam/free-game-radar` (production branch `main`, preview
+deployments off). Build command is empty and the output directory is the
+repository root, so the committed pages are what ships.
 
-Two workable setups:
+```
+Framework preset     None
+Build command        (empty)
+Output directory     /            (repository root)
+Production branch    main
+Non-production       no preview deploys
+```
 
-1. **Commit the generated pages** (simplest). Run `python3 build.py` locally, commit `game/`, `genre/`, `platform/` **and `zh/`** along with `data/games.json`, leave the build command empty.
+The Git link was created through the API (`POST /accounts/:id/pages/projects`
+with `source.type: github`), not the dashboard — the dashboard's "Connect to
+Git" flow hands off to a GitHub OAuth screen whose Authorize button stays
+disabled while the app has a pending permission update. For reference, that
+project body is:
+
+```json
+{
+  "name": "free-game-radar",
+  "production_branch": "main",
+  "source": {
+    "type": "github",
+    "config": {
+      "owner": "nickyam", "owner_id": "10184247",
+      "repo_name": "free-game-radar", "repo_id": "1476826763",
+      "production_branch": "main",
+      "deployments_enabled": true,
+      "production_deployments_enabled": true,
+      "preview_deployment_setting": "none",
+      "pr_comments_enabled": false
+    }
+  },
+  "build_config": {
+    "build_command": "", "destination_dir": "", "root_dir": "", "build_caching": false
+  }
+}
+```
+
+Swap `source` for `null` if the site is ever moved off Git integration.
+
+### Two workable setups
+
+1. **Commit the generated pages** (simplest, what this repo does). Run `python3 build.py` locally, commit `game/`, `genre/`, `platform/` **and `zh/`** along with `data/games.json`, leave the build command empty.
 2. **Build on Pages.** Set the build command to `python3 build.py` and keep the generated folders out of git; Cloudflare's build image ships Python 3. Pass the domain with a `SITE_URL` environment variable so the sitemap is absolute.
 
 `data/games.json` is fetched at runtime, so it is cached separately via `_headers`; the generated pages get default HTML caching. `_headers` needs no `/zh/` rule — the Chinese tree loads the same `assets/`.
