@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://free-game-radar.pages.dev/sitemap.xml
