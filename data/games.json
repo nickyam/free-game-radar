@@ -1,0 +1,1629 @@
+{
+  "updatedAt": "2026-11-28",
+  "taxonomy": {
+    "genres": {
+      "Action RPG": "动作角色扮演",
+      "Adventure": "冒险",
+      "Battle Royale": "大逃杀",
+      "Card": "卡牌",
+      "Hero Shooter": "英雄射击",
+      "MMORPG": "大型多人在线",
+      "MOBA": "MOBA",
+      "Party": "派对",
+      "Platformer": "平台跳跃",
+      "Racing": "竞速",
+      "Sandbox": "沙盒",
+      "Shooter": "射击",
+      "Simulation": "模拟",
+      "Sports": "体育",
+      "Strategy": "策略",
+      "Survival": "生存"
+    },
+    "platforms": {
+      "PC": "PC",
+      "PlayStation": "PlayStation",
+      "Xbox": "Xbox",
+      "Switch": "Switch",
+      "Mobile": "手机"
+    },
+    "modes": {
+      "Co-op": "合作",
+      "Creative": "创作",
+      "Local Multiplayer": "本地多人",
+      "Online Co-op": "在线合作",
+      "Online PvP": "在线对战",
+      "Party": "派对",
+      "Single-player": "单人"
+    }
+  },
+  "games": [
+    {
+      "id": "fortnite",
+      "title": "Fortnite",
+      "developer": "Epic Games",
+      "releaseYear": 2017,
+      "genres": [
+        "Battle Royale",
+        "Shooter",
+        "Sandbox"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch",
+        "Mobile"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 98,
+      "tagline": "Build, fight, and outlast 99 rivals.",
+      "description": "Fortnite turned the battle royale into a stage for everything from building fights to live concerts. Drop in solo or with a squad, scavenge gear, and use the building system to reshape the fight as it happens.",
+      "highlights": [
+        "Cross-platform squads",
+        "Creative maps and custom modes",
+        "Frequent seasonal crossovers"
+      ],
+      "monetization": "Cosmetics and battle pass only",
+      "modes": [
+        "Online PvP",
+        "Co-op",
+        "Creative"
+      ],
+      "officialUrl": "https://www.fortnite.com/",
+      "colors": [
+        "#6d28d9",
+        "#06b6d4"
+      ],
+      "featured": true,
+      "addedAt": "2026-11-18",
+      "i18n": {
+        "zh": {
+          "title": "堡垒之夜",
+          "tagline": "盖房子、抢枪、活到最后。",
+          "description": "《堡垒之夜》把大逃杀变成了一块什么都能搭的舞台：从造板对枪到线上演唱会。单人跳伞或组队落地，搜完装备再用手里的建造系统把战场重画一遍。",
+          "highlights": [
+            "跨平台组队",
+            "创意地图与自定义玩法",
+            "每季都有联动大事件"
+          ],
+          "monetization": "只有外观与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "warframe",
+      "title": "Warframe",
+      "developer": "Digital Extremes",
+      "releaseYear": 2013,
+      "genres": [
+        "Shooter",
+        "Action RPG",
+        "MMORPG"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch",
+        "Mobile"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 91,
+      "tagline": "Space ninjas with a hundred ways to move.",
+      "description": "A co-op action RPG about ancient warriors in biomechanical armour. The movement is fast, the arsenal is enormous, and almost every mission can be played with friends.",
+      "highlights": [
+        "Fluid parkour movement",
+        "Dozens of frames to master",
+        "Story quests that keep expanding"
+      ],
+      "monetization": "Cosmetics, slots, and boosters",
+      "modes": [
+        "Online Co-op",
+        "Single-player"
+      ],
+      "officialUrl": "https://www.warframe.com/",
+      "colors": [
+        "#0f172a",
+        "#f59e0b"
+      ],
+      "featured": true,
+      "addedAt": "2026-11-12",
+      "i18n": {
+        "zh": {
+          "title": "星际战甲",
+          "tagline": "太空忍者，一百种跑法。",
+          "description": "一款合作动作 RPG，主角是穿着生物机甲的古战士。移动很快，武器库大得离谱，几乎每个任务都能拉上朋友一起打。",
+          "highlights": [
+            "顺滑的跑酷位移",
+            "几十套战甲各有一套玩法",
+            "剧情任务持续往下写"
+          ],
+          "monetization": "外观、槽位与加成道具"
+        }
+      }
+    },
+    {
+      "id": "genshin-impact",
+      "title": "Genshin Impact",
+      "developer": "HoYoverse",
+      "releaseYear": 2020,
+      "genres": [
+        "Action RPG",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Mobile"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 95,
+      "tagline": "An open world that keeps giving.",
+      "description": "An open-world action RPG built around elemental reactions, exploration, and a large rotating cast of playable characters. You can ignore the gacha and still spend dozens of hours climbing, solving puzzles, and following the main story.",
+      "highlights": [
+        "Elemental combat combos",
+        "Huge hand-built open world",
+        "Regular story expansions"
+      ],
+      "monetization": "Character banners and battle pass",
+      "modes": [
+        "Single-player",
+        "Online Co-op"
+      ],
+      "officialUrl": "https://genshin.hoyoverse.com/",
+      "colors": [
+        "#0f766e",
+        "#fbbf24"
+      ],
+      "featured": true,
+      "addedAt": "2026-11-08",
+      "i18n": {
+        "zh": {
+          "title": "原神",
+          "tagline": "一个永远还有下一座山的开放世界。",
+          "description": "以元素反应、探索和轮换角色池为核心的开放世界动作 RPG。抽卡可以完全不碰，照样能花几十个小时爬山、解谜、跟着主线走。",
+          "highlights": [
+            "元素反应连招",
+            "手工搭建的大地图",
+            "稳定更新的主线剧情"
+          ],
+          "monetization": "角色卡池与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "counter-strike-2",
+      "title": "Counter-Strike 2",
+      "developer": "Valve",
+      "releaseYear": 2023,
+      "genres": [
+        "Shooter",
+        "Strategy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 96,
+      "tagline": "The benchmark for tactical shooters.",
+      "description": "A round-based 5v5 shooter where economy management and map control matter as much as aim. CS2 rebuilt the classic formula on Source 2 with sharper lighting and reworked smoke physics.",
+      "highlights": [
+        "Round-based 5v5 economy",
+        "Workshop maps and community servers",
+        "Deep movement and utility play"
+      ],
+      "monetization": "Cosmetic items only",
+      "modes": [
+        "Online PvP"
+      ],
+      "officialUrl": "https://www.counter-strike.net/",
+      "colors": [
+        "#b45309",
+        "#1f2937"
+      ],
+      "featured": true,
+      "addedAt": "2026-11-05",
+      "i18n": {
+        "zh": {
+          "title": "反恐精英2",
+          "tagline": "战术射击的那把尺子。",
+          "description": "回合制 5v5，经济管理、地图控制跟枪法一样重要。《反恐精英2》用 Source 2 重做了这套老公式，光照更利落，烟雾物理也重写了。",
+          "highlights": [
+            "5v5 回合经济",
+            "创意工坊地图与社区服",
+            "身法与道具的深度"
+          ],
+          "monetization": "仅限外观物品"
+        }
+      }
+    },
+    {
+      "id": "apex-legends",
+      "title": "Apex Legends",
+      "developer": "Respawn Entertainment",
+      "releaseYear": 2019,
+      "genres": [
+        "Battle Royale",
+        "Shooter"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 90,
+      "tagline": "Squad tactics at sprint speed.",
+      "description": "A hero-based battle royale focused on movement, ping communication, and squad synergy. The slide-and-climb traversal gives fights a pace that still feels distinct from the rest of the genre.",
+      "highlights": [
+        "Legend abilities and roles",
+        "Best-in-class ping system",
+        "Fast vertical traversal"
+      ],
+      "monetization": "Cosmetics and battle pass",
+      "modes": [
+        "Online PvP"
+      ],
+      "officialUrl": "https://www.ea.com/games/apex-legends",
+      "colors": [
+        "#b91c1c",
+        "#111827"
+      ],
+      "featured": false,
+      "addedAt": "2026-10-29",
+      "i18n": {
+        "zh": {
+          "title": "Apex 英雄",
+          "tagline": "小队战术，冲刺的速度。",
+          "description": "以移动、标记沟通和小队配合为核心的英雄大逃杀。滑铲接攀爬的位移，让交火节奏至今在同类里独一份。",
+          "highlights": [
+            "传奇技能与定位分工",
+            "业界最好用的标记系统",
+            "快速的垂直位移"
+          ],
+          "monetization": "外观与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "destiny-2",
+      "title": "Destiny 2",
+      "developer": "Bungie",
+      "releaseYear": 2017,
+      "genres": [
+        "Shooter",
+        "Action RPG",
+        "MMORPG"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 88,
+      "tagline": "Gunplay first, loot forever.",
+      "description": "A shared-world shooter with some of the best gun feel in the genre. The free New Light entry covers the opening campaign, core strikes, and the Crucible, with expansions sold separately.",
+      "highlights": [
+        "Excellent gunplay",
+        "Six-player raids",
+        "Free opening campaign"
+      ],
+      "monetization": "Expansions, seasons, and cosmetics",
+      "modes": [
+        "Online Co-op",
+        "Online PvP"
+      ],
+      "officialUrl": "https://www.bungie.net/7/en/Destiny/NewLight",
+      "colors": [
+        "#1e3a8a",
+        "#93c5fd"
+      ],
+      "featured": false,
+      "addedAt": "2026-10-24",
+      "i18n": {
+        "zh": {
+          "title": "命运2",
+          "tagline": "先把枪感做好，再谈刷装备。",
+          "description": "共享世界射击游戏，枪感在同类里数一数二。免费的入门部分包含开场战役、基础突击和熔炉 PvP，资料片另买。",
+          "highlights": [
+            "极佳的枪械手感",
+            "六人突袭",
+            "免费的开场战役"
+          ],
+          "monetization": "资料片、赛季与外观"
+        }
+      }
+    },
+    {
+      "id": "path-of-exile",
+      "title": "Path of Exile",
+      "developer": "Grinding Gear Games",
+      "releaseYear": 2013,
+      "genres": [
+        "Action RPG",
+        "MMORPG"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 89,
+      "tagline": "A build-crafting rabbit hole with no bottom.",
+      "description": "A dark action RPG famous for its passive skill tree and flexible gem system. Leagues reset the economy every few months, so returning players start on roughly equal footing.",
+      "highlights": [
+        "Massive passive skill tree",
+        "Seasonal challenge leagues",
+        "No pay-to-win items"
+      ],
+      "monetization": "Cosmetics and stash tabs",
+      "modes": [
+        "Online Co-op",
+        "Single-player"
+      ],
+      "officialUrl": "https://www.pathofexile.com/",
+      "colors": [
+        "#3f1d1d",
+        "#b45309"
+      ],
+      "featured": false,
+      "addedAt": "2026-10-20",
+      "i18n": {
+        "zh": {
+          "title": "流放之路",
+          "tagline": "一条没有底的天赋树。",
+          "description": "以庞大被动天赋树和宝石技能组合出名的暗黑系动作 RPG。每隔几个月开新赛季重置经济，回坑的人起点差不多。",
+          "highlights": [
+            "巨型被动天赋树",
+            "赛季挑战联赛",
+            "没有付费变强的道具"
+          ],
+          "monetization": "外观与仓库页"
+        }
+      }
+    },
+    {
+      "id": "rocket-league",
+      "title": "Rocket League",
+      "developer": "Psyonix",
+      "releaseYear": 2015,
+      "genres": [
+        "Racing",
+        "Sports",
+        "Party"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 92,
+      "tagline": "Soccer, but the ball is huge and the cars fly.",
+      "description": "A physics-driven mix of arcade racing and football. The rules take a minute to learn; the aerial control and team rotations can absorb years.",
+      "highlights": [
+        "Cross-platform play",
+        "Skill-based ranked ladder",
+        "Short, replayable matches"
+      ],
+      "monetization": "Cosmetics and rocket pass",
+      "modes": [
+        "Online PvP",
+        "Local Multiplayer"
+      ],
+      "officialUrl": "https://www.rocketleague.com/",
+      "colors": [
+        "#1d4ed8",
+        "#f97316"
+      ],
+      "featured": false,
+      "addedAt": "2026-10-16",
+      "i18n": {
+        "zh": {
+          "title": "火箭联盟",
+          "tagline": "足球，但球很大，车会飞。",
+          "description": "把街机赛车和足球焊在一起的物理游戏。规则一分钟学会，空中控球和轮转站位能练好几年。",
+          "highlights": [
+            "跨平台联机",
+            "按技术分段的排位",
+            "短局、可以反复打"
+          ],
+          "monetization": "外观与火箭通行证"
+        }
+      }
+    },
+    {
+      "id": "fall-guys",
+      "title": "Fall Guys",
+      "developer": "Mediatonic",
+      "releaseYear": 2020,
+      "genres": [
+        "Party",
+        "Battle Royale"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 84,
+      "tagline": "Wobble through the obstacle course.",
+      "description": "A party battle royale where dozens of bean-shaped players sprint through obstacle courses until one is left. Best played with friends and a tolerance for physics comedy.",
+      "highlights": [
+        "Chaotic obstacle courses",
+        "Short rounds, low commitment",
+        "Cross-platform parties"
+      ],
+      "monetization": "Cosmetics and season pass",
+      "modes": [
+        "Online PvP",
+        "Party"
+      ],
+      "officialUrl": "https://www.fallguys.com/",
+      "colors": [
+        "#db2777",
+        "#38bdf8"
+      ],
+      "featured": false,
+      "addedAt": "2026-10-11",
+      "i18n": {
+        "zh": {
+          "title": "糖豆人",
+          "tagline": "一群软糖人在障碍赛里连滚带爬。",
+          "description": "派对大逃杀，几十个豆子形状的选手冲过障碍关卡，活到最后只剩一个。最好和朋友一起玩，外加一点对物理喜剧的容忍度。",
+          "highlights": [
+            "混乱的障碍关卡",
+            "单局很短，随时能走",
+            "跨平台组队"
+          ],
+          "monetization": "外观与季票"
+        }
+      }
+    },
+    {
+      "id": "overwatch-2",
+      "title": "Overwatch 2",
+      "developer": "Blizzard Entertainment",
+      "releaseYear": 2022,
+      "genres": [
+        "Hero Shooter",
+        "Shooter"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 86,
+      "tagline": "Role-based hero combat, five to a side.",
+      "description": "A team shooter built around hero kits, ultimates, and tight map geometry. Matches are short, roles are clearly defined, and swapping heroes mid-game is part of the strategy.",
+      "highlights": [
+        "Distinct hero abilities",
+        "Role queue and open queue",
+        "Frequent seasonal modes"
+      ],
+      "monetization": "Cosmetics and battle pass",
+      "modes": [
+        "Online PvP"
+      ],
+      "officialUrl": "https://overwatch.blizzard.com/",
+      "colors": [
+        "#f97316",
+        "#64748b"
+      ],
+      "featured": false,
+      "addedAt": "2026-10-07",
+      "i18n": {
+        "zh": {
+          "title": "守望先锋2",
+          "tagline": "按英雄组队，按秒算团战。",
+          "description": "围绕英雄技能、终极技能和紧凑地图设计的团队射击。对局短、分工清楚，中途换英雄本身就是战术的一部分。",
+          "highlights": [
+            "辨识度高的英雄技能",
+            "职责队列与开放队列",
+            "频率很高的季节玩法"
+          ],
+          "monetization": "外观与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "marvel-rivals",
+      "title": "Marvel Rivals",
+      "developer": "NetEase Games",
+      "releaseYear": 2024,
+      "genres": [
+        "Hero Shooter",
+        "Shooter"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 93,
+      "tagline": "Six heroes, destructible maps, no shortage of chaos.",
+      "description": "A 6v6 hero shooter built around Marvel characters and team-up abilities. Destructible environments and role synergy give every match a different shape.",
+      "highlights": [
+        "Team-up hero abilities",
+        "Destructible maps",
+        "Fast seasonal content"
+      ],
+      "monetization": "Cosmetics and battle pass",
+      "modes": [
+        "Online PvP"
+      ],
+      "officialUrl": "https://www.marvelrivals.com/",
+      "colors": [
+        "#4c1d95",
+        "#22d3ee"
+      ],
+      "featured": true,
+      "addedAt": "2026-11-22",
+      "i18n": {
+        "zh": {
+          "title": "漫威争锋",
+          "tagline": "六个英雄，地图能拆，乱得有理。",
+          "description": "6v6 英雄射击，围绕漫威角色和组队连携技能展开。场景可破坏，加上定位互补，每局的形状都不一样。",
+          "highlights": [
+            "英雄组队连携",
+            "可破坏地图",
+            "节奏很快的赛季内容"
+          ],
+          "monetization": "外观与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "the-finals",
+      "title": "The Finals",
+      "developer": "Embark Studios",
+      "releaseYear": 2023,
+      "genres": [
+        "Shooter",
+        "Battle Royale"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 87,
+      "tagline": "Destroy the arena to win the cashout.",
+      "description": "A squad shooter where the map is mostly destructible and the objective is a moving cashout. Gadgets, traversal, and environmental destruction matter more than holding a single angle.",
+      "highlights": [
+        "Fully destructible buildings",
+        "Light, medium, heavy builds",
+        "Objective-driven matches"
+      ],
+      "monetization": "Cosmetics and battle pass",
+      "modes": [
+        "Online PvP"
+      ],
+      "officialUrl": "https://www.thefinals.com/",
+      "colors": [
+        "#065f46",
+        "#facc15"
+      ],
+      "featured": false,
+      "addedAt": "2026-11-15",
+      "i18n": {
+        "zh": {
+          "tagline": "把赛场拆了，才拿得到钱箱。",
+          "description": "小队射击，地图大部分可破坏，目标是会移动的提现点。道具、位移和环境破坏，比死守一个角度重要得多。",
+          "highlights": [
+            "整栋楼都能拆",
+            "轻、中、重三种体型",
+            "围绕目标推进的对局"
+          ],
+          "monetization": "外观与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "war-thunder",
+      "title": "War Thunder",
+      "developer": "Gaijin Entertainment",
+      "releaseYear": 2013,
+      "genres": [
+        "Shooter",
+        "Simulation"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 82,
+      "tagline": "Tanks, planes, and ships on one battlefield.",
+      "description": "A vehicular combat game spanning aircraft, tanks, and naval forces from the interwar period to the modern era. Realistic and arcade modes sit side by side, so the learning curve is up to you.",
+      "highlights": [
+        "Huge vehicle roster",
+        "Combined arms battles",
+        "Arcade and realistic modes"
+      ],
+      "monetization": "Premium vehicles and boosters",
+      "modes": [
+        "Online PvP",
+        "Online Co-op"
+      ],
+      "officialUrl": "https://warthunder.com/",
+      "colors": [
+        "#3f3f46",
+        "#a16207"
+      ],
+      "featured": false,
+      "addedAt": "2026-09-30",
+      "i18n": {
+        "zh": {
+          "title": "战争雷霆",
+          "tagline": "坦克、飞机、军舰，同一个战场。",
+          "description": "载具战斗游戏，从战间期一路覆盖到现代，飞机坦克军舰都有。拟真和街机两种模式并存，难度曲线自己挑。",
+          "highlights": [
+            "庞大的载具阵容",
+            "陆海空协同作战",
+            "街机与拟真双模式"
+          ],
+          "monetization": "付费载具与加成"
+        }
+      }
+    },
+    {
+      "id": "albion-online",
+      "title": "Albion Online",
+      "developer": "Sandbox Interactive",
+      "releaseYear": 2017,
+      "genres": [
+        "MMORPG",
+        "Sandbox",
+        "Survival"
+      ],
+      "platforms": [
+        "PC",
+        "Mobile"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 80,
+      "tagline": "A player-driven economy with real stakes.",
+      "description": "A sandbox MMORPG where almost every item is crafted by players. The full-loot PvP zones are dangerous, but they are also where the best stories and the best money are.",
+      "highlights": [
+        "Player-run economy",
+        "Cross-platform PC and mobile",
+        "Guild warfare and territory"
+      ],
+      "monetization": "Premium status and cosmetics",
+      "modes": [
+        "Online PvP",
+        "Online Co-op"
+      ],
+      "officialUrl": "https://albiononline.com/",
+      "colors": [
+        "#14532d",
+        "#84cc16"
+      ],
+      "featured": false,
+      "addedAt": "2026-09-25",
+      "i18n": {
+        "zh": {
+          "title": "阿尔比恩 Online",
+          "tagline": "玩家自己撑起来的经济，输赢都算数。",
+          "description": "沙盒 MMORPG，几乎每件装备都由玩家打造。全掉落 PvP 区很危险，但最好的故事和最高的收益也在那里。",
+          "highlights": [
+            "玩家主导的经济",
+            "PC 与手机互通",
+            "公会战争与领地争夺"
+          ],
+          "monetization": "会员状态与外观"
+        }
+      }
+    },
+    {
+      "id": "guild-wars-2",
+      "title": "Guild Wars 2",
+      "developer": "ArenaNet",
+      "releaseYear": 2012,
+      "genres": [
+        "MMORPG",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 83,
+      "tagline": "An MMO that respects your time.",
+      "description": "A buy-once, no-subscription MMO with a free core campaign. Dynamic events replace quest hubs, and the base game alone is a generous introduction to Tyria.",
+      "highlights": [
+        "No subscription fee",
+        "Dynamic open-world events",
+        "Generous free core game"
+      ],
+      "monetization": "Expansions and gem store",
+      "modes": [
+        "Online Co-op",
+        "Online PvP"
+      ],
+      "officialUrl": "https://www.guildwars2.com/",
+      "colors": [
+        "#7c2d12",
+        "#f59e0b"
+      ],
+      "featured": false,
+      "addedAt": "2026-09-21",
+      "i18n": {
+        "zh": {
+          "title": "激战2",
+          "tagline": "一款尊重你时间的 MMO。",
+          "description": "买断制、没有月卡的 MMO，本体战役免费。动态事件取代了任务点，光玩基础版就够认识泰瑞亚。",
+          "highlights": [
+            "没有月费",
+            "野外动态事件",
+            "本体内容给得很大方"
+          ],
+          "monetization": "资料片与宝石商店"
+        }
+      }
+    },
+    {
+      "id": "dota-2",
+      "title": "Dota 2",
+      "developer": "Valve",
+      "releaseYear": 2013,
+      "genres": [
+        "MOBA",
+        "Strategy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 87,
+      "tagline": "The deepest draft in competitive gaming.",
+      "description": "A five-on-five MOBA with every hero unlocked from the start. The item shop, timings, and draft phase reward preparation as much as mechanical skill.",
+      "highlights": [
+        "All heroes free",
+        "Deep item and draft systems",
+        "Full replay and spectating tools"
+      ],
+      "monetization": "Cosmetics and battle pass",
+      "modes": [
+        "Online PvP"
+      ],
+      "officialUrl": "https://www.dota2.com/",
+      "colors": [
+        "#7f1d1d",
+        "#1e293b"
+      ],
+      "featured": false,
+      "addedAt": "2026-09-17",
+      "i18n": {
+        "zh": {
+          "title": "刀塔2",
+          "tagline": "竞技游戏里最深的选人博弈。",
+          "description": "5v5 MOBA，所有英雄开局全解锁。装备、时间点和选人阶段的准备，跟操作一样重要。",
+          "highlights": [
+            "全英雄免费",
+            "装备与选人的深度",
+            "完整的录像与观战工具"
+          ],
+          "monetization": "外观与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "league-of-legends",
+      "title": "League of Legends",
+      "developer": "Riot Games",
+      "releaseYear": 2009,
+      "genres": [
+        "MOBA",
+        "Strategy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 94,
+      "tagline": "One map, endless matchups.",
+      "description": "The most-played MOBA in the world, built around a single lane-based map and a roster that keeps growing. Champions unlock through play, so the barrier is time rather than money.",
+      "highlights": [
+        "Large champion roster",
+        "Ranked solo and flex queues",
+        "Regular balance patches"
+      ],
+      "monetization": "Champions and skins",
+      "modes": [
+        "Online PvP"
+      ],
+      "officialUrl": "https://www.leagueoflegends.com/",
+      "colors": [
+        "#1e3a8a",
+        "#c084fc"
+      ],
+      "featured": false,
+      "addedAt": "2026-09-12",
+      "i18n": {
+        "zh": {
+          "title": "英雄联盟",
+          "tagline": "一张地图，无尽的对手组合。",
+          "description": "全球玩得最多的 MOBA，围绕一张分路地图和不断扩张的英雄池。英雄靠玩解锁，门槛是时间而不是钱。",
+          "highlights": [
+            "庞大的英雄池",
+            "单双排与灵活排位",
+            "稳定的平衡补丁"
+          ],
+          "monetization": "英雄与皮肤"
+        }
+      }
+    },
+    {
+      "id": "valorant",
+      "title": "VALORANT",
+      "developer": "Riot Games",
+      "releaseYear": 2020,
+      "genres": [
+        "Shooter",
+        "Strategy"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 91,
+      "tagline": "Tactical gunplay with a hero kit.",
+      "description": "A 5v5 tactical shooter that adds agent abilities to the economy-driven round loop. Information denial and site executes matter as much as raw aim.",
+      "highlights": [
+        "Agent abilities and ultimates",
+        "Round-based economy",
+        "Ranked competitive ladder"
+      ],
+      "monetization": "Skins and battle pass",
+      "modes": [
+        "Online PvP"
+      ],
+      "officialUrl": "https://playvalorant.com/",
+      "colors": [
+        "#be123c",
+        "#0f172a"
+      ],
+      "featured": false,
+      "addedAt": "2026-09-08",
+      "i18n": {
+        "zh": {
+          "title": "无畏契约",
+          "tagline": "战术枪法，加一套技能包。",
+          "description": "5v5 战术射击，在回合经济之上加了特工技能。信息封锁和进点执行，跟纯粹的对枪同样关键。",
+          "highlights": [
+            "特工技能与终极技能",
+            "回合经济",
+            "竞技排位"
+          ],
+          "monetization": "皮肤与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "pubg-battlegrounds",
+      "title": "PUBG: BATTLEGROUNDS",
+      "developer": "Krafton",
+      "releaseYear": 2017,
+      "genres": [
+        "Battle Royale",
+        "Shooter"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 85,
+      "tagline": "The original large-scale battle royale.",
+      "description": "A 100-player battle royale built around looting, positioning, and the final few circles. The pacing is slower and more deliberate than most modern shooters in the genre.",
+      "highlights": [
+        "100-player matches",
+        "Vehicle and squad play",
+        "Multiple maps and modes"
+      ],
+      "monetization": "Cosmetics and battle pass",
+      "modes": [
+        "Online PvP"
+      ],
+      "officialUrl": "https://pubg.com/",
+      "colors": [
+        "#78350f",
+        "#f59e0b"
+      ],
+      "featured": false,
+      "addedAt": "2026-09-03",
+      "i18n": {
+        "zh": {
+          "title": "绝地求生",
+          "tagline": "大逃杀的原版。",
+          "description": "100 人大逃杀，靠搜刮、走位和最后几个圈活下来。节奏比现在多数同类更慢、更讲耐心。",
+          "highlights": [
+            "100 人对局",
+            "载具与小队配合",
+            "多张地图多种模式"
+          ],
+          "monetization": "外观与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "hearthstone",
+      "title": "Hearthstone",
+      "developer": "Blizzard Entertainment",
+      "releaseYear": 2014,
+      "genres": [
+        "Card",
+        "Strategy"
+      ],
+      "platforms": [
+        "PC",
+        "Mobile"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 83,
+      "tagline": "A card game that fits in a coffee break.",
+      "description": "A turn-based collectible card game with short matches and a low rules ceiling. Free decks and solo adventures make it easy to try before spending anything.",
+      "highlights": [
+        "Short, mobile-friendly matches",
+        "Solo adventures",
+        "Frequent card expansions"
+      ],
+      "monetization": "Card packs and cosmetics",
+      "modes": [
+        "Online PvP",
+        "Single-player"
+      ],
+      "officialUrl": "https://playhearthstone.com/",
+      "colors": [
+        "#92400e",
+        "#fcd34d"
+      ],
+      "featured": false,
+      "addedAt": "2026-08-29",
+      "i18n": {
+        "zh": {
+          "title": "炉石传说",
+          "tagline": "一杯咖啡就能打完的卡牌游戏。",
+          "description": "回合制集换式卡牌，对局短、规则门槛低。有免费卡组和单人冒险，先试再花钱。",
+          "highlights": [
+            "短局，适合手机",
+            "单人冒险模式",
+            "频繁的卡牌扩展"
+          ],
+          "monetization": "卡包与外观"
+        }
+      }
+    },
+    {
+      "id": "teamfight-tactics",
+      "title": "Teamfight Tactics",
+      "developer": "Riot Games",
+      "releaseYear": 2019,
+      "genres": [
+        "Strategy",
+        "Card"
+      ],
+      "platforms": [
+        "PC",
+        "Mobile"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 81,
+      "tagline": "An auto-battler that rewards planning.",
+      "description": "An eight-player auto-battler where you build a board from a shared champion pool. Each set rotates the roster, so the meta never stays still for long.",
+      "highlights": [
+        "Eight-player lobbies",
+        "Set-based roster rotations",
+        "Cross-platform PC and mobile"
+      ],
+      "monetization": "Little Legends and passes",
+      "modes": [
+        "Online PvP"
+      ],
+      "officialUrl": "https://teamfighttactics.leagueoflegends.com/",
+      "colors": [
+        "#312e81",
+        "#a78bfa"
+      ],
+      "featured": false,
+      "addedAt": "2026-08-24",
+      "i18n": {
+        "zh": {
+          "title": "云顶之弈",
+          "tagline": "奖励提前规划的自动战斗。",
+          "description": "八人自动战斗，从共享英雄池里搭阵容。每个赛季换一次牌池，环境很难长期不变。",
+          "highlights": [
+            "八人同局",
+            "按赛季轮换英雄池",
+            "PC 与手机互通"
+          ],
+          "monetization": "小小英雄与通行证"
+        }
+      }
+    },
+    {
+      "id": "wuthering-waves",
+      "title": "Wuthering Waves",
+      "developer": "Kuro Games",
+      "releaseYear": 2024,
+      "genres": [
+        "Action RPG",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Mobile"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 82,
+      "tagline": "Fast combat in a broken-open world.",
+      "description": "An open-world action RPG with a heavier focus on parries, dodges, and combo routing than most of its peers. Exploration is built around traversal chains rather than checklist markers.",
+      "highlights": [
+        "Parry-focused combat",
+        "Traversal-heavy exploration",
+        "Cross-platform progression"
+      ],
+      "monetization": "Character banners and battle pass",
+      "modes": [
+        "Single-player",
+        "Online Co-op"
+      ],
+      "officialUrl": "https://wutheringwaves.kurogames.com/",
+      "colors": [
+        "#0e7490",
+        "#a3e635"
+      ],
+      "featured": false,
+      "addedAt": "2026-11-20",
+      "i18n": {
+        "zh": {
+          "title": "鸣潮",
+          "tagline": "残破开放世界里的快节奏战斗。",
+          "description": "开放世界动作 RPG，比同类更看重弹反、闪避和连段编排。探索靠位移串起来，而不是照着清单打勾。",
+          "highlights": [
+            "以弹反为核心的战斗",
+            "重位移的探索",
+            "跨平台进度互通"
+          ],
+          "monetization": "角色卡池与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "zenless-zone-zero",
+      "title": "Zenless Zone Zero",
+      "developer": "HoYoverse",
+      "releaseYear": 2024,
+      "genres": [
+        "Action RPG",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Mobile"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 80,
+      "tagline": "Stylish urban combat with a comic-book edge.",
+      "description": "A fast, combo-driven action RPG set in a post-apocalyptic city. The presentation is loud, the combat is responsive, and the roguelike mode gives the roster room to breathe.",
+      "highlights": [
+        "Combo-heavy combat",
+        "Distinct urban art direction",
+        "Roguelike side mode"
+      ],
+      "monetization": "Character banners and battle pass",
+      "modes": [
+        "Single-player"
+      ],
+      "officialUrl": "https://zenless.hoyoverse.com/",
+      "colors": [
+        "#111827",
+        "#facc15"
+      ],
+      "featured": false,
+      "addedAt": "2026-11-17",
+      "i18n": {
+        "zh": {
+          "title": "绝区零",
+          "tagline": "都市里打得很花。",
+          "description": "节奏极快、以连招驱动的动作 RPG，舞台是末世都市。演出很吵，手感很跟手，肉鸽模式给了角色池喘息的空间。",
+          "highlights": [
+            "连招密集的战斗",
+            "鲜明的都市美术",
+            "肉鸽副玩法"
+          ],
+          "monetization": "角色卡池与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "once-human",
+      "title": "Once Human",
+      "developer": "Starry Studio",
+      "releaseYear": 2024,
+      "genres": [
+        "Survival",
+        "Shooter",
+        "Sandbox"
+      ],
+      "platforms": [
+        "PC",
+        "Mobile"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 78,
+      "tagline": "Build a base, then defend it from the weird.",
+      "description": "A free-to-play survival shooter with base building, crafting, and a shared open world. The tone leans into cosmic horror, but the loop is familiar: gather, build, and push into harder zones.",
+      "highlights": [
+        "Base building and crafting",
+        "Shared open world",
+        "Cross-platform PC and mobile"
+      ],
+      "monetization": "Cosmetics and battle pass",
+      "modes": [
+        "Online Co-op",
+        "Online PvP"
+      ],
+      "officialUrl": "https://www.oncehuman.game/",
+      "colors": [
+        "#365314",
+        "#22d3ee"
+      ],
+      "featured": false,
+      "addedAt": "2026-11-23",
+      "i18n": {
+        "zh": {
+          "title": "七日世界",
+          "tagline": "先盖房，再挡住那些说不清的东西。",
+          "description": "免费生存射击，含建造、制作和共享开放世界。味道往宇宙恐怖上靠，循环还是老一套：采集、建造、往更难的区域推。",
+          "highlights": [
+            "建造与制作",
+            "共享开放世界",
+            "PC 与手机互通"
+          ],
+          "monetization": "外观与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "0-ad",
+      "title": "0 A.D.",
+      "developer": "Wildfire Games",
+      "releaseYear": 2010,
+      "genres": [
+        "Strategy",
+        "Simulation"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "radarScore": 72,
+      "tagline": "An open-source RTS with ancient empires.",
+      "description": "A free, open-source real-time strategy game set between 500 BC and 1 AD. It is a community project with no in-game store, no account requirement, and a genuinely old-school RTS pace.",
+      "highlights": [
+        "Completely free and open source",
+        "Historical factions and units",
+        "No store or account required"
+      ],
+      "monetization": "None — community project",
+      "modes": [
+        "Single-player",
+        "Online PvP"
+      ],
+      "officialUrl": "https://play0ad.com/",
+      "colors": [
+        "#78350f",
+        "#fde68a"
+      ],
+      "featured": false,
+      "addedAt": "2026-08-12",
+      "i18n": {
+        "zh": {
+          "tagline": "开源即时战略，演的是古代帝国。",
+          "description": "免费的开放源码即时战略，背景放在公元前 500 年到公元 1 年。社区项目，没有内购、不用账号，节奏是老派 RTS 那种慢。",
+          "highlights": [
+            "完全免费、开源",
+            "历史派系与兵种",
+            "不需要商店或账号"
+          ],
+          "monetization": "无 —— 社区项目"
+        }
+      }
+    },
+    {
+      "id": "openttd",
+      "title": "OpenTTD",
+      "developer": "OpenTTD Team",
+      "releaseYear": 2004,
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "radarScore": 70,
+      "tagline": "The transport tycoon that never stopped growing.",
+      "description": "An open-source remake of Transport Tycoon Deluxe with decades of community patches, mods, and quality-of-life improvements. The graphics are old; the simulation is still absurdly deep.",
+      "highlights": [
+        "Open-source and free forever",
+        "Huge mod and NewGRF library",
+        "Deep transport simulation"
+      ],
+      "monetization": "None — open source",
+      "modes": [
+        "Single-player",
+        "Online Co-op"
+      ],
+      "officialUrl": "https://www.openttd.org/",
+      "colors": [
+        "#064e3b",
+        "#34d399"
+      ],
+      "featured": false,
+      "addedAt": "2026-08-07",
+      "i18n": {
+        "zh": {
+          "tagline": "一直在长的运输大亨。",
+          "description": "Transport Tycoon Deluxe 的开源重制，几十年社区补丁、MOD 和体验优化堆下来。画面很旧，模拟深度依旧离谱。",
+          "highlights": [
+            "开源，永久免费",
+            "庞大的 MOD 与 NewGRF 库",
+            "极深的运输模拟"
+          ],
+          "monetization": "无 —— 开源项目"
+        }
+      }
+    },
+    {
+      "id": "cave-story",
+      "title": "Cave Story",
+      "developer": "Studio Pixel",
+      "releaseYear": 2004,
+      "genres": [
+        "Adventure",
+        "Shooter"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "radarScore": 69,
+      "tagline": "A one-person classic that still holds up.",
+      "description": "A side-scrolling action adventure made largely by one developer. The original PC release is freeware, and its tight controls and multiple endings still make it a worthwhile afternoon.",
+      "highlights": [
+        "Original PC version is freeware",
+        "Multiple endings",
+        "Tight, simple controls"
+      ],
+      "monetization": "None — freeware",
+      "modes": [
+        "Single-player"
+      ],
+      "officialUrl": "https://www.cavestory.org/",
+      "colors": [
+        "#1e293b",
+        "#94a3b8"
+      ],
+      "featured": false,
+      "addedAt": "2026-08-02",
+      "i18n": {
+        "zh": {
+          "title": "洞窟物语",
+          "tagline": "一个人做出来的经典，现在还能打。",
+          "description": "横版动作冒险，基本由一位开发者完成。PC 原版是免费软件，手感利落、多结局，值得花一个下午。",
+          "highlights": [
+            "PC 原版免费",
+            "多结局",
+            "简单但精准的操作"
+          ],
+          "monetization": "无 —— 免费软件"
+        }
+      }
+    },
+    {
+      "id": "doki-doki-literature-club",
+      "title": "Doki Doki Literature Club!",
+      "developer": "Team Salvato",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Simulation"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "radarScore": 75,
+      "tagline": "A visual novel that knows you are reading it.",
+      "description": "A free visual novel that starts as a school club romance and gradually turns into something else. It is short, memorable, and best experienced without spoilers.",
+      "highlights": [
+        "Free to download",
+        "Short, spoiler-sensitive story",
+        "Genre-bending presentation"
+      ],
+      "monetization": "None — freeware",
+      "modes": [
+        "Single-player"
+      ],
+      "officialUrl": "https://ddlc.moe/",
+      "colors": [
+        "#831843",
+        "#f9a8d4"
+      ],
+      "featured": false,
+      "addedAt": "2026-07-28",
+      "i18n": {
+        "zh": {
+          "title": "心跳文学部",
+          "tagline": "一个知道你在读它的视觉小说。",
+          "description": "免费视觉小说，从社团恋爱喜剧开场，慢慢变成别的东西。篇幅短，印象深，最好别被剧透。",
+          "highlights": [
+            "免费下载",
+            "短篇，怕剧透",
+            "会让类型变形的演出"
+          ],
+          "monetization": "无 —— 免费软件"
+        }
+      }
+    },
+    {
+      "id": "astros-playroom",
+      "title": "Astro's Playroom",
+      "developer": "Team Asobi",
+      "releaseYear": 2020,
+      "genres": [
+        "Platformer",
+        "Adventure"
+      ],
+      "platforms": [
+        "PlayStation"
+      ],
+      "freeType": "Free to Keep",
+      "radarScore": 77,
+      "tagline": "A controller demo that became a small classic.",
+      "description": "A short 3D platformer pre-installed on every PlayStation 5. It is built to show off the DualSense, but the level design and soundtrack stand on their own.",
+      "highlights": [
+        "Included with every PS5",
+        "DualSense haptics showcase",
+        "Short, polished campaign"
+      ],
+      "monetization": "None — included with PS5",
+      "modes": [
+        "Single-player"
+      ],
+      "officialUrl": "https://www.playstation.com/en-us/games/astros-playroom/",
+      "colors": [
+        "#1e3a8a",
+        "#e2e8f0"
+      ],
+      "featured": false,
+      "addedAt": "2026-11-10",
+      "i18n": {
+        "zh": {
+          "tagline": "一个手柄演示，做成了小经典。",
+          "description": "预装在每台 PS5 里的短篇 3D 平台游戏。本来是为了展示 DualSense，结果关卡设计和配乐自己站住了。",
+          "highlights": [
+            "每台 PS5 自带",
+            "DualSense 触觉展示",
+            "短而精致的流程"
+          ],
+          "monetization": "无 —— 随 PS5 附带"
+        }
+      }
+    },
+    {
+      "id": "pokemon-unite",
+      "title": "Pokémon UNITE",
+      "developer": "TiMi Studio Group",
+      "releaseYear": 2021,
+      "genres": [
+        "MOBA",
+        "Strategy"
+      ],
+      "platforms": [
+        "Switch",
+        "Mobile"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 79,
+      "tagline": "Five-minute MOBA matches with Pokémon.",
+      "description": "A streamlined MOBA built for short sessions and cross-platform play. The roster, objectives, and scoring are simpler than a PC MOBA, which makes it an easy first step into the genre.",
+      "highlights": [
+        "Short 10-minute matches",
+        "Cross-platform Switch and mobile",
+        "Simplified MOBA systems"
+      ],
+      "monetization": "Cosmetics and battle pass",
+      "modes": [
+        "Online PvP",
+        "Online Co-op"
+      ],
+      "officialUrl": "https://unite.pokemon.com/",
+      "colors": [
+        "#f59e0b",
+        "#3b82f6"
+      ],
+      "featured": false,
+      "addedAt": "2026-11-06",
+      "i18n": {
+        "zh": {
+          "title": "宝可梦大集结",
+          "tagline": "五分钟一局的宝可梦 MOBA。",
+          "description": "为短局和跨平台做的简化 MOBA。角色、目标和计分都比 PC MOBA 简单，正好当入门第一步。",
+          "highlights": [
+            "十分钟一局",
+            "Switch 与手机互通",
+            "简化的 MOBA 系统"
+          ],
+          "monetization": "外观与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "brawl-stars",
+      "title": "Brawl Stars",
+      "developer": "Supercell",
+      "releaseYear": 2018,
+      "genres": [
+        "MOBA",
+        "Party"
+      ],
+      "platforms": [
+        "Mobile"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 84,
+      "tagline": "Three-minute brawls built for mobile.",
+      "description": "A fast, team-based mobile game with short matches and a roster of unlockable brawlers. It is designed for one-thumb play, but the higher ranks still reward map knowledge and timing.",
+      "highlights": [
+        "Matches under three minutes",
+        "One-thumb mobile controls",
+        "Multiple casual and ranked modes"
+      ],
+      "monetization": "Brawlers and cosmetics",
+      "modes": [
+        "Online PvP",
+        "Party"
+      ],
+      "officialUrl": "https://supercell.com/en/games/brawlstars/",
+      "colors": [
+        "#7c3aed",
+        "#facc15"
+      ],
+      "featured": false,
+      "addedAt": "2026-10-31",
+      "i18n": {
+        "zh": {
+          "title": "荒野乱斗",
+          "tagline": "为手机做的三分钟乱斗。",
+          "description": "快节奏团队手游，对局短，斗士逐个解锁。设计成单手能玩，但高段位照样吃地图理解和时机。",
+          "highlights": [
+            "三分钟以内一局",
+            "单指操作",
+            "休闲与排位多种模式"
+          ],
+          "monetization": "斗士与外观"
+        }
+      }
+    },
+    {
+      "id": "call-of-duty-mobile",
+      "title": "Call of Duty: Mobile",
+      "developer": "TiMi Studio Group",
+      "releaseYear": 2019,
+      "genres": [
+        "Shooter",
+        "Battle Royale"
+      ],
+      "platforms": [
+        "Mobile"
+      ],
+      "freeType": "Free to Play",
+      "radarScore": 86,
+      "tagline": "Console-scale shootouts in your pocket.",
+      "description": "A mobile shooter with a full multiplayer suite and a battle royale mode. The controls take some setup, but the map variety and progression are unusually deep for the platform.",
+      "highlights": [
+        "Classic multiplayer maps",
+        "Battle royale mode",
+        "Controller support"
+      ],
+      "monetization": "Cosmetics and battle pass",
+      "modes": [
+        "Online PvP"
+      ],
+      "officialUrl": "https://www.callofduty.com/mobile",
+      "colors": [
+        "#334155",
+        "#f97316"
+      ],
+      "featured": false,
+      "addedAt": "2026-10-26",
+      "i18n": {
+        "zh": {
+          "title": "使命召唤手游",
+          "tagline": "把主机规模的交火塞进口袋。",
+          "description": "手机射击游戏，多人模式齐全，还带大逃杀。操作要调一调，但地图数量和成长线在这个平台上算很厚。",
+          "highlights": [
+            "经典多人地图",
+            "大逃杀模式",
+            "支持手柄"
+          ],
+          "monetization": "外观与战斗通行证"
+        }
+      }
+    },
+    {
+      "id": "bread-and-fred",
+      "title": "Bread & Fred",
+      "developer": "SandCastles Studio",
+      "releaseYear": 2023,
+      "genres": [
+        "Platformer",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC",
+        "PlayStation",
+        "Xbox",
+        "Switch"
+      ],
+      "freeType": "Free to Keep",
+      "claimEnds": "2026-12-03T16:00:00Z",
+      "radarScore": 80,
+      "tagline": "Two penguins, one rope, and a mountain that wants you to fall.",
+      "description": "Cling to walls, swing on the rope between you, and time every jump to get two overweight penguins up a snowfield. It is a precision platformer built for exactly two players: the rope means one bad call drops both of you back down the mountain, and the solo mode ties you to a rock named Jeff instead.",
+      "highlights": [
+        "Rope physics turn every jump into a negotiation",
+        "Local, split-screen, and Remote Play Together",
+        "Hard enough that the falls are the point"
+      ],
+      "monetization": "Premium game, free during the Epic giveaway; soundtrack and edition packs sold separately",
+      "modes": [
+        "Single-player",
+        "Online Co-op",
+        "Local Multiplayer"
+      ],
+      "officialUrl": "https://store.epicgames.com/en-US/p/bread-and-fred-1db362",
+      "colors": [
+        "#1b3a57",
+        "#7dd3fc"
+      ],
+      "featured": true,
+      "addedAt": "2026-11-27",
+      "i18n": {
+        "zh": {
+          "tagline": "两只企鹅，一根绳，一座想让你摔下去的山。",
+          "description": "贴墙爬，抓着两人之间的绳子荡，每一次起跳都要算准，才能把两只圆滚滚的企鹅弄上雪坡。这是一款为标准双人设计的硬核平台游戏：绳子意味着一个失误就把两人一起送回山脚；单人模式则把你和一块叫 Jeff 的石头绑在一起。",
+          "highlights": [
+            "绳子物理让每次起跳都变成谈判",
+            "本地、分屏与 Remote Play Together",
+            "难到摔下去本身就是玩法"
+          ],
+          "monetization": "付费游戏，Epic 限免期间免费；原声带与版本包另售"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "source": "prime",
+  "kind": "announcement",
+  "feed": "https://primegaming.blog/feed/",
+  "label": "Prime Gaming monthly",
+  "note": "需要 Amazon Prime 会员；领取后永久保留，但要逐个手领。",
+  "platforms": [
+    "PC"
+  ],
+  "fetchedAt": "2026-11-29T14:09:56Z",
+  "counts": {
+    "posts": 10,
+    "matched": 7,
+    "games": 12
+  },
+  "newest": "2025-10-02T17:02:01Z",
+  "outdated": true,
+  "posts": [
+    {
+      "title": "Prime Gaming October Content Update: DragonStrike, XCOM® 2 and More",
+      "link": "https://primegaming.blog/prime-gaming-october-content-update-dragonstrike-xcom-2-and-more-f5195e1c0235?source=rss----7be39e914f2b---4",
+      "published": "Thu, 02 Oct 2025 17:02:01 GMT",
+      "publishedAt": "2025-10-02T17:02:01Z",
+      "month": "October",
+      "games": [
+        "DragonStrike",
+        "XCOM® 2"
+      ]
+    },
+    {
+      "title": "Prime Gaming September Content Update: Dungeons & Dragons: Ravenloft Series, Sid Meier’s…",
+      "link": "https://primegaming.blog/prime-gaming-september-content-update-dungeons-dragons-ravenloft-series-sid-meiers-151cadf44304?source=rss----7be39e914f2b---4",
+      "published": "Thu, 04 Sep 2025 16:57:38 GMT",
+      "publishedAt": "2025-09-04T16:57:38Z",
+      "month": "September",
+      "games": [
+        "Dungeons & Dragons: Ravenloft Series"
+      ]
+    },
+    {
+      "title": "Prime Gaming August Content Update: Sid Meier’s Civilization® III Complete, Tin Hearts and More",
+      "link": "https://primegaming.blog/prime-gaming-august-content-update-sid-meiers-civilization-iii-complete-tin-hearts-and-more-3843c3b7a5fa?source=rss----7be39e914f2b---4",
+      "published": "Thu, 07 Aug 2025 21:45:02 GMT",
+      "publishedAt": "2025-08-07T21:45:02Z",
+      "month": "August",
+      "games": [
+        "Sid Meier’s Civilization® III Complete",
+        "Tin Hearts"
+      ]
+    },
+    {
+      "title": "Prime Gaming July Content Update: Boxes: Lost Fragments, Paquerette Down the Bunburrows and More",
+      "link": "https://primegaming.blog/prime-gaming-july-content-update-boxes-lost-fragments-paquerette-down-the-bunburrows-and-more-8d359820a1b9?source=rss----7be39e914f2b---4",
+      "published": "Tue, 01 Jul 2025 16:56:57 GMT",
+      "publishedAt": "2025-07-01T16:56:57Z",
+      "month": "July",
+      "games": [
+        "Boxes: Lost Fragments",
+        "Paquerette Down the Bunburrows"
+      ]
+    },
+    {
+      "title": "Prime Gaming June Content Update: Mordheim: City of the Damned, The Abandoned Planet and More",
+      "link": "https://primegaming.blog/prime-gaming-june-content-update-mordheim-city-of-the-damned-the-abandoned-planet-and-more-bf171463f587?source=rss----7be39e914f2b---4",
+      "published": "Thu, 05 Jun 2025 17:02:49 GMT",
+      "publishedAt": "2025-06-05T17:02:49Z",
+      "month": "June",
+      "games": [
+        "Mordheim: City of the Damned",
+        "The Abandoned Planet"
+      ]
+    },
+    {
+      "title": "Prime Gaming May Content Update: STAR WARS™ Galactic Battlegrounds Saga, LEGO® Star Wars™ — The…",
+      "link": "https://primegaming.blog/prime-gaming-may-content-update-star-wars-galactic-battlegrounds-saga-lego-star-wars-the-e1b09ab88a29?source=rss----7be39e914f2b---4",
+      "published": "Thu, 01 May 2025 16:56:02 GMT",
+      "publishedAt": "2025-05-01T16:56:02Z",
+      "month": "May",
+      "games": [
+        "STAR WARS™ Galactic Battlegrounds Saga"
+      ]
+    },
+    {
+      "title": "Prime Gaming April Content Update: Mafia III: Definitive Edition, Gravity Circuit, Minecraft…",
+      "link": "https://primegaming.blog/prime-gaming-april-content-update-mafia-iii-definitive-edition-gravity-circuit-minecraft-19475b4ff9d3?source=rss----7be39e914f2b---4",
+      "published": "Thu, 03 Apr 2025 16:56:23 GMT",
+      "publishedAt": "2025-04-03T16:56:23Z",
+      "month": "April",
+      "games": [
+        "Mafia III: Definitive Edition",
+        "Gravity Circuit"
+      ]
+    }
+  ]
+}

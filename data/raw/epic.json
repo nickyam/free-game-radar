@@ -1,0 +1,183 @@
+{
+  "source": "epic",
+  "endpoint": "https://store-site-backend-static.ak.epicgames.com/freeGamesPromotions",
+  "fetchedAt": "2026-11-29T14:46:58Z",
+  "country": "US",
+  "locale": "en-US",
+  "counts": {
+    "seen": 13,
+    "giveaways": 1,
+    "freeToPlay": 1,
+    "skipped": 11,
+    "upcoming": 1
+  },
+  "items": [
+    {
+      "source": "epic",
+      "sourceId": "0623017cf9f341efbe07557f46beb4e8",
+      "title": "Firestone – Idle Clicker Online RPG",
+      "slug": "firestone-online-idle-rpg-bfd04b",
+      "developer": null,
+      "releaseYear": null,
+      "genres": [],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.epicgames.com/en-US/p/firestone-online-idle-rpg-bfd04b",
+      "officialUrl": null,
+      "description": "Your heroes never stop fighting. Build an unstoppable team in a fantasy idle RPG with AFK progression and offline rewards. Collect heroes and powerful gear, master formations, defeat epic bosses, and return to bigger rewards and endless in…",
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-29T14:46:58Z"
+    },
+    {
+      "source": "epic",
+      "sourceId": "f0a333114190492c84a9decd2bb43875",
+      "title": "Bread and Fred",
+      "slug": "bread-and-fred-1db362",
+      "developer": null,
+      "releaseYear": null,
+      "genres": [],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 14.99,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": "2026-11-26T16:00:00.000Z",
+      "claimEnds": "2026-12-03T16:00:00.000Z",
+      "storeUrl": "https://store.epicgames.com/en-US/p/bread-and-fred-1db362",
+      "officialUrl": null,
+      "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumbl…",
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-29T14:46:58Z"
+    }
+  ],
+  "upcoming": [
+    {
+      "source": "epic",
+      "title": "Strange Antiquities",
+      "slug": "strange-antiquities-e37660",
+      "price": {
+        "original": 17.99,
+        "now": 17.99,
+        "currency": "USD"
+      },
+      "claimStarts": "2026-12-03T16:00:00.000Z",
+      "claimEnds": "2026-12-10T16:00:00.000Z",
+      "confidence": "guess",
+      "note": "upcoming promotion with 0% discount — Epic does not publish the future price"
+    }
+  ],
+  "skipped": [
+    {
+      "title": "Them's Fightin' Herds",
+      "reason": "full price",
+      "price": {
+        "original": 19.99,
+        "now": 19.99,
+        "currency": "USD"
+      }
+    },
+    {
+      "title": "Model Builder: Complete Edition",
+      "reason": "full price",
+      "price": {
+        "original": 19.99,
+        "now": 19.99,
+        "currency": "USD"
+      }
+    },
+    {
+      "title": "Eternal Threads",
+      "reason": "discount",
+      "price": {
+        "original": 19.99,
+        "now": 3.99,
+        "currency": "USD"
+      }
+    },
+    {
+      "title": "Ghostrunner 2",
+      "reason": "full price",
+      "price": {
+        "original": 39.99,
+        "now": 39.99,
+        "currency": "USD"
+      }
+    },
+    {
+      "title": "Lost Castle: The Old Ones Awaken",
+      "reason": "full price",
+      "price": {
+        "original": 3.99,
+        "now": 3.99,
+        "currency": "USD"
+      }
+    },
+    {
+      "title": "LISA: The Definitive Edition",
+      "reason": "full price",
+      "price": {
+        "original": 24.99,
+        "now": 24.99,
+        "currency": "USD"
+      }
+    },
+    {
+      "title": "Castlevania Anniversary Collection",
+      "reason": "full price",
+      "price": {
+        "original": 19.99,
+        "now": 19.99,
+        "currency": "USD"
+      }
+    },
+    {
+      "title": "Monument Valley",
+      "reason": "full price",
+      "price": {
+        "original": 7.99,
+        "now": 7.99,
+        "currency": "USD"
+      }
+    },
+    {
+      "title": "Strange Antiquities",
+      "reason": "full price",
+      "price": {
+        "original": 17.99,
+        "now": 17.99,
+        "currency": "USD"
+      }
+    },
+    {
+      "title": "Luftrausers",
+      "reason": "discount",
+      "price": {
+        "original": 9.99,
+        "now": 1.99,
+        "currency": "USD"
+      }
+    },
+    {
+      "title": "TerraScape",
+      "reason": "discount",
+      "price": {
+        "original": 16.99,
+        "now": 11.89,
+        "currency": "USD"
+      }
+    }
+  ]
+}

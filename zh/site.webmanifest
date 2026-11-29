@@ -1,0 +1,20 @@
+{
+  "name": "免费游戏雷达",
+  "short_name": "游戏雷达",
+  "description": "在 PC、主机和手机上，发现值得玩的免费游玩与免费拥有游戏。",
+  "lang": "zh-Hans",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06080b",
+  "theme_color": "#06080b",
+  "icons": [
+    {
+      "src": "../assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

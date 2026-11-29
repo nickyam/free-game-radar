@@ -1,0 +1,1027 @@
+{
+  "source": "steam",
+  "endpoint": "https://store.steampowered.com/api/appdetails",
+  "fetchedAt": "2026-11-27T17:38:01Z",
+  "country": "US",
+  "language": "english",
+  "sortBy": "_ASC",
+  "counts": {
+    "candidates": 20,
+    "kept": 19,
+    "skipped": 1,
+    "librarySize": 23740,
+    "weekends": 0,
+    "weekendsProbed": 27
+  },
+  "items": [
+    {
+      "source": "steam",
+      "sourceId": "730",
+      "title": "Counter-Strike 2",
+      "slug": null,
+      "developer": "Valve",
+      "publisher": "Valve",
+      "releaseYear": 2012,
+      "genres": [
+        "Action"
+      ],
+      "steamGenres": [
+        "Action"
+      ],
+      "steamCategories": [
+        "Multi-player",
+        "Cross-Platform Multiplayer",
+        "Steam Trading Cards",
+        "Steam Workshop",
+        "Steam Workshop",
+        "In-App Purchases",
+        "Adjustable Text Size",
+        "Camera Comfort",
+        "Color Alternatives",
+        "Custom Volume Controls",
+        "Playable without Timed Input",
+        "Stereo Sound",
+        "Surround Sound",
+        "Valve Anti-Cheat enabled",
+        "Stats",
+        "Remote Play on Phone",
+        "Remote Play on Tablet",
+        "Remote Play on TV",
+        "Steam Timeline"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/730",
+      "officialUrl": "http://counter-strike.net/",
+      "description": "For over two decades, Counter-Strike has offered an elite competitive experience, one shaped by millions of players from across the globe. And now the next chapter in the CS story is about to begin. This is Counter-Strike 2.",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "1172470",
+      "title": "Apex Legends™",
+      "slug": null,
+      "developer": "Respawn",
+      "publisher": "Electronic Arts",
+      "releaseYear": 2020,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steamGenres": [
+        "Action",
+        "Adventure"
+      ],
+      "steamCategories": [
+        "Multi-player",
+        "PvP",
+        "Online PvP",
+        "Co-op",
+        "Online Co-op",
+        "Steam Achievements",
+        "Full controller support",
+        "Steam Trading Cards",
+        "In-App Purchases",
+        "Chat Speech-to-text",
+        "Playable without Timed Input",
+        "DualShock Controller Support",
+        "DualSense Controller Support",
+        "DualSense Controller Support"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/1172470",
+      "officialUrl": "https://www.ea.com/games/apex-legends",
+      "description": "Apex Legends is the award-winning, free-to-play Hero Shooter from Respawn Entertainment. Master an ever-growing roster of legendary characters with powerful abilities, and experience strategic squad play and innovative gameplay in the next…",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "2767030",
+      "title": "Marvel Rivals",
+      "slug": null,
+      "developer": "NetEase Games",
+      "publisher": "NetEase Games",
+      "releaseYear": 2024,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Massively Multiplayer",
+        "Racing",
+        "RPG",
+        "Strategy"
+      ],
+      "steamGenres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Massively Multiplayer",
+        "Racing",
+        "RPG",
+        "Strategy"
+      ],
+      "steamCategories": [
+        "Multi-player",
+        "PvP",
+        "Online PvP",
+        "Co-op",
+        "Online Co-op",
+        "Cross-Platform Multiplayer",
+        "Steam Achievements",
+        "Full controller support",
+        "In-App Purchases",
+        "DualShock Controller Support",
+        "DualShock Controller Support",
+        "DualSense Controller Support",
+        "DualSense Controller Support",
+        "Family Sharing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/2767030",
+      "officialUrl": "https://www.marvelrivals.com",
+      "description": "Marvel Rivals is a Super Hero Team-Based PVP Shooter! Assemble an all-star Marvel squad, devise countless strategies by combining powers to form unique Team-Up skills and fight in destructible, ever-changing battlefields across the continu…",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "3393110",
+      "title": "AION 2",
+      "slug": null,
+      "developer": "NC",
+      "publisher": "NC",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer",
+        "RPG"
+      ],
+      "steamGenres": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer",
+        "RPG"
+      ],
+      "steamCategories": [
+        "Multi-player",
+        "MMO",
+        "PvP",
+        "Online PvP",
+        "Co-op",
+        "Online Co-op",
+        "In-App Purchases",
+        "Adjustable Text Size",
+        "Camera Comfort",
+        "Color Alternatives",
+        "#category_contrast_controls",
+        "Custom Volume Controls",
+        "Stereo Sound",
+        "Subtitle Options",
+        "Surround Sound",
+        "Family Sharing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/3393110",
+      "officialUrl": "https://aion2.plaync.com/en-us/conts/teaser",
+      "description": "AION 2 is the only MMORPG built around a world where the sky is the battlefield. Choose your faction, ascend as a Daeva, and fight a faction war across a world 36 times larger than the original. PC only, on Unreal Engine 5.",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "230410",
+      "title": "Warframe",
+      "slug": null,
+      "developer": "Digital Extremes",
+      "publisher": "Digital Extremes",
+      "releaseYear": 2013,
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "steamGenres": [
+        "Action",
+        "RPG"
+      ],
+      "steamCategories": [
+        "Single-player",
+        "Multi-player",
+        "Co-op",
+        "Online Co-op",
+        "Cross-Platform Multiplayer",
+        "Steam Achievements",
+        "Full controller support",
+        "Steam Trading Cards",
+        "Steam Workshop",
+        "In-App Purchases",
+        "Camera Comfort",
+        "Color Alternatives",
+        "Custom Volume Controls",
+        "Playable without Timed Input",
+        "DualShock Controller Support",
+        "DualShock Controller Support",
+        "DualSense Controller Support",
+        "DualSense Controller Support",
+        "Steam Input API Support",
+        "Stereo Sound",
+        "Surround Sound",
+        "Remote Play on Phone",
+        "Remote Play on Tablet",
+        "Remote Play on TV",
+        "HDR available"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/230410",
+      "officialUrl": "http://www.warframe.com",
+      "description": "Awaken as an unstoppable warrior and battle alongside your friends in this story-driven free-to-play online action game",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "4262460",
+      "title": "ROB RUN",
+      "slug": null,
+      "developer": "Kefir",
+      "publisher": "Kefir",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Massively Multiplayer",
+        "RPG",
+        "Simulation",
+        "Early Access"
+      ],
+      "steamGenres": [
+        "Action",
+        "Massively Multiplayer",
+        "RPG",
+        "Simulation",
+        "Early Access"
+      ],
+      "steamCategories": [
+        "Multi-player",
+        "MMO",
+        "PvP",
+        "Online PvP",
+        "Co-op",
+        "Online Co-op",
+        "In-App Purchases",
+        "Steam Cloud",
+        "Family Sharing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/4262460",
+      "officialUrl": null,
+      "description": "ROB RUN is a brutal crime sandbox featuring thousands of players. Rise above everyone through the grit, the grime, and the struggle. Break free and take yourself from squalor by any means.",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "236390",
+      "title": "War Thunder",
+      "slug": null,
+      "developer": "Gaijin Entertainment",
+      "publisher": "Gaijin Network Ltd",
+      "releaseYear": 2013,
+      "genres": [
+        "Action",
+        "Massively Multiplayer",
+        "Simulation"
+      ],
+      "steamGenres": [
+        "Action",
+        "Massively Multiplayer",
+        "Simulation"
+      ],
+      "steamCategories": [
+        "Single-player",
+        "Multi-player",
+        "MMO",
+        "PvP",
+        "Online PvP",
+        "Co-op",
+        "Online Co-op",
+        "Cross-Platform Multiplayer",
+        "Steam Achievements",
+        "Full controller support",
+        "VR Supported",
+        "Steam Trading Cards",
+        "In-App Purchases",
+        "Adjustable Text Size",
+        "Camera Comfort",
+        "Color Alternatives",
+        "Custom Volume Controls",
+        "Playable without Timed Input",
+        "DualShock Controller Support",
+        "DualSense Controller Support",
+        "Steam Input API Support",
+        "Stereo Sound",
+        "Surround Sound",
+        "Remote Play on Phone",
+        "Remote Play on Tablet"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/236390",
+      "officialUrl": "http://warthunder.com/",
+      "description": "War Thunder is the most comprehensive free-to-play, cross-platform, MMO military game dedicated to aviation, armoured vehicles, and naval craft, from the early 20th century to the most advanced modern combat units. Join now and take part i…",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "570",
+      "title": "Dota 2",
+      "slug": null,
+      "developer": "Valve",
+      "publisher": "Valve",
+      "releaseYear": 2013,
+      "genres": [
+        "Action",
+        "Strategy"
+      ],
+      "steamGenres": [
+        "Action",
+        "Strategy"
+      ],
+      "steamCategories": [
+        "Multi-player",
+        "Co-op",
+        "Steam Trading Cards",
+        "Steam Workshop",
+        "SteamVR Collectibles",
+        "In-App Purchases",
+        "Camera Comfort",
+        "Color Alternatives",
+        "Custom Volume Controls",
+        "Valve Anti-Cheat enabled",
+        "Steam Timeline"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/570",
+      "officialUrl": "http://www.dota2.com/",
+      "description": "Every day, millions of players worldwide enter battle as one of over a hundred Dota heroes. And no matter if it's their 10th hour of play or 1,000th, there's always something new to discover. With regular updates that ensure a constant evo…",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "1222670",
+      "title": "The Sims™ 4",
+      "slug": null,
+      "developer": "Maxis",
+      "publisher": "Electronic Arts",
+      "releaseYear": 2020,
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Simulation"
+      ],
+      "steamGenres": [
+        "Adventure",
+        "Casual",
+        "Simulation"
+      ],
+      "steamCategories": [
+        "Single-player",
+        "Steam Trading Cards",
+        "In-App Purchases",
+        "Mouse Only Option",
+        "Playable without Timed Input",
+        "Save Anytime",
+        "Stereo Sound",
+        "Surround Sound",
+        "Remote Play on Tablet"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/1222670",
+      "officialUrl": "https://www.ea.com/games/the-sims/the-sims-4",
+      "description": "Play with life and discover the possibilities. Unleash your imagination and create a world of Sims that’s wholly unique. Explore and customize every detail from Sims to homes–and much more.",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "1973530",
+      "title": "Limbus Company",
+      "slug": null,
+      "developer": "ProjectMoon",
+      "publisher": "ProjectMoon",
+      "releaseYear": 2023,
+      "genres": [],
+      "steamGenres": [],
+      "steamCategories": [
+        "Single-player",
+        "In-App Purchases",
+        "Family Sharing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/1973530",
+      "officialUrl": "https://limbuscompany.kr/",
+      "description": "As the Executive Manager of Limbus Company, lead your group of twelve Sinners, venture into the buried facilities of Lobotomy Corporation, and lay claim on the Golden Boughs.",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "4126040",
+      "title": "Aniimo",
+      "slug": null,
+      "developer": "Pawprint Studio",
+      "publisher": "Pawprint Studio",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steamGenres": [
+        "Action",
+        "Adventure",
+        "Massively Multiplayer",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steamCategories": [
+        "Single-player",
+        "Multi-player",
+        "PvP",
+        "Online PvP",
+        "Co-op",
+        "Online Co-op",
+        "Cross-Platform Multiplayer",
+        "Steam Achievements",
+        "In-App Purchases",
+        "DualSense Controller Support",
+        "DualSense Controller Support",
+        "Partial Controller Support",
+        "Family Sharing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/4126040",
+      "officialUrl": "https://www.aniimo.com/",
+      "description": "Aniimo is a free-to-play, next-gen creature-catching open-world RPG. Explore the vast continent of Idyll, Twine with unique Aniimo, unlock new abilities. Travel to a sky-floating metropolis, meet other Pathfinders, and battle in exciting c…",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "359550",
+      "title": "Tom Clancy's Rainbow Six Siege",
+      "slug": null,
+      "developer": "Ubisoft Montreal",
+      "publisher": "Ubisoft",
+      "releaseYear": 2015,
+      "genres": [
+        "Action"
+      ],
+      "steamGenres": [
+        "Action"
+      ],
+      "steamCategories": [
+        "Single-player",
+        "Multi-player",
+        "PvP",
+        "Online PvP",
+        "Co-op",
+        "Online Co-op",
+        "Full controller support",
+        "Steam Trading Cards",
+        "In-App Purchases",
+        "DualShock Controller Support",
+        "DualShock Controller Support",
+        "DualSense Controller Support",
+        "DualSense Controller Support",
+        "Remote Play on Phone",
+        "Remote Play on Tablet"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/359550",
+      "officialUrl": "http://rainbow6.ubi.com/",
+      "description": "Tom Clancy's Rainbow Six Siege is an elite, tactical team-based shooter where superior planning and execution triumph.",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "438100",
+      "title": "VRChat",
+      "slug": null,
+      "developer": "VRChat Inc.",
+      "publisher": "VRChat Inc.",
+      "releaseYear": 2017,
+      "genres": [
+        "Adventure",
+        "Casual",
+        "Massively Multiplayer",
+        "Simulation",
+        "Sports",
+        "Early Access"
+      ],
+      "steamGenres": [
+        "Adventure",
+        "Casual",
+        "Massively Multiplayer",
+        "Simulation",
+        "Sports",
+        "Early Access"
+      ],
+      "steamCategories": [
+        "Multi-player",
+        "MMO",
+        "PvP",
+        "Online PvP",
+        "Co-op",
+        "Online Co-op",
+        "Cross-Platform Multiplayer",
+        "Full controller support",
+        "Tracked Controller Support",
+        "VR Supported",
+        "In-App Purchases",
+        "DualShock Controller Support",
+        "DualShock Controller Support",
+        "DualSense Controller Support",
+        "DualSense Controller Support",
+        "Family Sharing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/438100",
+      "officialUrl": "http://www.vrchat.com",
+      "description": "Join our growing community as you explore, play, and help craft the future of social VR. Create worlds and custom avatars. Welcome to VRChat.",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "3564740",
+      "title": "Where Winds Meet",
+      "slug": null,
+      "developer": "Everstone Studio",
+      "publisher": "NetEase Games",
+      "releaseYear": 2025,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Massively Multiplayer",
+        "Racing",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steamGenres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Indie",
+        "Massively Multiplayer",
+        "Racing",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steamCategories": [
+        "Single-player",
+        "Multi-player",
+        "PvP",
+        "Online PvP",
+        "Co-op",
+        "Online Co-op",
+        "Cross-Platform Multiplayer",
+        "Steam Achievements",
+        "Full controller support",
+        "In-App Purchases",
+        "DualShock Controller Support",
+        "DualShock Controller Support",
+        "DualSense Controller Support",
+        "DualSense Controller Support",
+        "Family Sharing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/3564740",
+      "officialUrl": "https://www.wherewindsmeetgame.com/",
+      "description": "Step into an open-world action-adventure RPG set in ancient China. Uncover the secrets of your own identity as you rise from a humble village wanderer to the sword master of the imperial capital. Learn martial arts and build your reputatio…",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "1085660",
+      "title": "Destiny 2",
+      "slug": null,
+      "developer": "Bungie",
+      "publisher": "Bungie",
+      "releaseYear": 2019,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "steamGenres": [
+        "Action",
+        "Adventure"
+      ],
+      "steamCategories": [
+        "Single-player",
+        "Multi-player",
+        "PvP",
+        "Online PvP",
+        "Co-op",
+        "Online Co-op",
+        "Steam Achievements",
+        "In-App Purchases",
+        "Color Alternatives",
+        "Custom Volume Controls",
+        "DualShock Controller Support",
+        "DualSense Controller Support",
+        "Subtitle Options",
+        "Partial Controller Support",
+        "Family Sharing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/1085660",
+      "officialUrl": "https://www.bungie.net/",
+      "description": "Explore the mysteries of Sol and experience exhilirating first-person shooter combat in Destiny 2. Unlock powerful abilities and collect unique gear across story missions, co-op, and PvP modes.",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "216150",
+      "title": "MapleStory",
+      "slug": null,
+      "developer": "NEXON Korea Corporation",
+      "publisher": "Nexon America Inc.",
+      "releaseYear": 2012,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Massively Multiplayer",
+        "RPG"
+      ],
+      "steamGenres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Massively Multiplayer",
+        "RPG"
+      ],
+      "steamCategories": [
+        "Single-player",
+        "Multi-player",
+        "MMO",
+        "Co-op",
+        "Steam Trading Cards"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/216150",
+      "officialUrl": "https://www.nexon.com/maplestory",
+      "description": "Join over 260 million players worldwide in MapleStory, the world’s biggest 2D MMORPG adventure! Play now for free.",
+      "hasInAppPurchases": false,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "1449850",
+      "title": "Yu-Gi-Oh! Master Duel",
+      "slug": null,
+      "developer": "KONAMI",
+      "publisher": "KONAMI",
+      "releaseYear": 2022,
+      "genres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steamGenres": [
+        "Simulation",
+        "Strategy"
+      ],
+      "steamCategories": [
+        "Single-player",
+        "Multi-player",
+        "PvP",
+        "Online PvP",
+        "Cross-Platform Multiplayer",
+        "Steam Achievements",
+        "Steam Trading Cards",
+        "In-App Purchases",
+        "Family Sharing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/1449850",
+      "officialUrl": "https://www.konami.com/yugioh/masterduel/",
+      "description": "Yu-Gi-Oh! MASTER DUEL is the ultimate free-to-play cross-platform strategy card game with fast-paced Duels, stunning HD graphics and a new, dynamic soundtrack! Get ready to challenge Duelists around the world!",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "3513350",
+      "title": "Wuthering Waves",
+      "slug": null,
+      "developer": "KURO GAMES",
+      "publisher": "KURO GAMES",
+      "releaseYear": 2025,
+      "genres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steamGenres": [
+        "Action",
+        "Adventure",
+        "RPG"
+      ],
+      "steamCategories": [
+        "Single-player",
+        "In-App Purchases",
+        "DualShock Controller Support",
+        "DualSense Controller Support",
+        "DualSense Controller Support",
+        "Partial Controller Support",
+        "Family Sharing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/3513350",
+      "officialUrl": "https://wutheringwaves.kurogames.com/main/",
+      "description": "Wuthering Waves is a story-rich open-world action RPG with a high degree of freedom. You wake from your slumber as Rover, joined by a vibrant cast of Resonators on a journey to reclaim your lost memories and change the world.",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    },
+    {
+      "source": "steam",
+      "sourceId": "2139460",
+      "title": "Once Human",
+      "slug": null,
+      "developer": "Starry Studio",
+      "publisher": "Starry Studio",
+      "releaseYear": 2024,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Massively Multiplayer",
+        "Racing",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steamGenres": [
+        "Action",
+        "Adventure",
+        "Casual",
+        "Massively Multiplayer",
+        "Racing",
+        "RPG",
+        "Simulation",
+        "Strategy"
+      ],
+      "steamCategories": [
+        "Multi-player",
+        "MMO",
+        "PvP",
+        "Online PvP",
+        "Co-op",
+        "Online Co-op",
+        "Full controller support",
+        "Steam Trading Cards",
+        "In-App Purchases",
+        "DualShock Controller Support",
+        "DualShock Controller Support",
+        "DualSense Controller Support",
+        "DualSense Controller Support",
+        "Family Sharing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Play",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": null
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://store.steampowered.com/app/2139460",
+      "officialUrl": "https://t.co/gRX2BR4tj9",
+      "description": "Once Human is a Strange Worlds Survival Game set in a strange, post-apocalyptic future. Unite with friends to fight monstrous enemies, uncover secret plots, compete for resources, and build your own territory. Once, you were merely human.…",
+      "hasInAppPurchases": true,
+      "confidence": "confirmed",
+      "fetchedAt": "2026-11-27T17:38:01Z"
+    }
+  ],
+  "skipped": [
+    {
+      "appid": "2807960",
+      "reason": "not free at fetch time"
+    }
+  ],
+  "weekends": []
+}

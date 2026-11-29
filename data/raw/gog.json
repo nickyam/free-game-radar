@@ -1,0 +1,4354 @@
+{
+  "source": "gog",
+  "kind": "catalog",
+  "endpoint": "https://catalog.gog.com/v1/catalog",
+  "fetchedAt": "2026-11-29T14:08:16Z",
+  "country": "US",
+  "currency": "USD",
+  "pages": [
+    1,
+    2,
+    3
+  ],
+  "counts": {
+    "seen": 144,
+    "giveaways": 1,
+    "freeToPlay": 144,
+    "skipped": 0,
+    "reportable": 12
+  },
+  "items": [
+    {
+      "source": "gog",
+      "sourceId": "1749944763",
+      "title": "Office Party Tech Demo",
+      "slug": "office_party_tech_demo",
+      "developer": "Eek! Games, LLC",
+      "releaseYear": 2026,
+      "genres": [
+        "Simulation",
+        "Adventure",
+        "Virtual life"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/office_party_tech_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1688102341",
+      "title": "Secret Files: Tunguska - Remastered Demo",
+      "slug": "secret_files_tunguska_remastered_demo",
+      "developer": "Animation Arts",
+      "releaseYear": 2026,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Mystery"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/secret_files_tunguska_remastered_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1899459325",
+      "title": "Mothville: The City of Hidden Things Demo",
+      "slug": "mothville_the_city_of_hidden_things_demo",
+      "developer": "Whimsical Universes",
+      "releaseYear": 2026,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Hidden Object"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/mothville_the_city_of_hidden_things_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1944263720",
+      "title": "PARALLAXIS Demo",
+      "slug": "parallaxis_demo",
+      "developer": "Screen Tear Studios",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "FPP",
+        "Sci-fi"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/parallaxis_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1746915002",
+      "title": "Rustwater Demo",
+      "slug": "rustwater_demo",
+      "developer": "Rock Square Thunder",
+      "releaseYear": 2026,
+      "genres": [
+        "Simulation",
+        "Adventure",
+        "Exploration"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/rustwater_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1570934743",
+      "title": "Glasshouse Demo",
+      "slug": "glasshouse_demo",
+      "developer": "FLAT28",
+      "releaseYear": 2026,
+      "genres": [
+        "Role-playing",
+        "Point-and-click",
+        "Narrative"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/glasshouse_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1682691070",
+      "title": "COP BASTARD Demo",
+      "slug": "cop_bastard_demo",
+      "developer": "targim.",
+      "releaseYear": 2026,
+      "genres": [
+        "Shooter",
+        "Action",
+        "FPP"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/cop_bastard_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2052407773",
+      "title": "Painkiller RTX",
+      "slug": "painkiller_rtx",
+      "developer": "Merry Pencil Studios",
+      "releaseYear": 2026,
+      "genres": [
+        "Shooter",
+        "FPP",
+        "Horror"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/painkiller_rtx",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": true,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2063973557",
+      "title": "Black Flower Demo",
+      "slug": "black_flower_demo",
+      "developer": "Triomatica Games",
+      "releaseYear": 2026,
+      "genres": [
+        "Strategy",
+        "Roguelike",
+        "Survival"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/black_flower_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1261915717",
+      "title": "Dice Crawler Demo",
+      "slug": "dice_crawler_demo",
+      "developer": "Karol Sollich",
+      "releaseYear": 2026,
+      "genres": [
+        "Role-playing",
+        "Strategy",
+        "Roguelike"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/dice_crawler_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2146039675",
+      "title": "Roadhouse Simulator Demo",
+      "slug": "roadhouse_simulator_demo",
+      "developer": "DRAGO entertainment",
+      "releaseYear": 2026,
+      "genres": [
+        "Simulation",
+        "FPP",
+        "Managerial"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/roadhouse_simulator_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1940274368",
+      "title": "Knytt Classic",
+      "slug": "knytt_classic",
+      "developer": "Bit Kid, Inc.",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Platformer"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/knytt_classic",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1925316340",
+      "title": "Escape from Umbra Demo",
+      "slug": "escape_from_umbra_demo",
+      "developer": "WildSphere",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/escape_from_umbra_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2013434102",
+      "title": "IRON NEST: Heavy Turret Simulator Demo",
+      "slug": "iron_nest_heavy_turret_simulator_demo",
+      "developer": "Nick Nieuwoudt",
+      "releaseYear": 2026,
+      "genres": [
+        "Simulation",
+        "Action",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/iron_nest_heavy_turret_simulator_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1374090799",
+      "title": "Lumina Veil",
+      "slug": "lumina_veil",
+      "developer": "Hamster Cafe",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/lumina_veil",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1295242061",
+      "title": "Spirits of Baciu Demo",
+      "slug": "spirits_of_baciu_demo",
+      "developer": "Horns Level Up Games",
+      "releaseYear": 2026,
+      "genres": [
+        "Platformer",
+        "Adventure",
+        "Point-and-click"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/spirits_of_baciu_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1837881804",
+      "title": "Aisle Survive Demo",
+      "slug": "aisle_survive_demo",
+      "developer": "Studio Skerratt",
+      "releaseYear": 2026,
+      "genres": [
+        "Strategy",
+        "Action",
+        "Roguelike"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/aisle_survive_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1185833168",
+      "title": "Darkstone Restoration Demo",
+      "slug": "darkstone_restoration_demo",
+      "developer": "Paul Cuisset",
+      "releaseYear": 2026,
+      "genres": [
+        "Role-playing",
+        "Action",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/darkstone_restoration_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2099920760",
+      "title": "Blades of Fire Demo",
+      "slug": "blades_of_fire_demo",
+      "developer": "MercurySteam",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/blades_of_fire_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1468565130",
+      "title": "Celsius Strays Demo",
+      "slug": "celsius_strays_demo",
+      "developer": "COWCAT, Patch Works Interactive",
+      "releaseYear": 2026,
+      "genres": [
+        "Adventure",
+        "Narrative",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/celsius_strays_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1505957126",
+      "title": "The Golden Caravan Demo",
+      "slug": "the_golden_caravan_demo",
+      "developer": "Bigfoot Gaming",
+      "releaseYear": 2026,
+      "genres": [
+        "Strategy",
+        "Role-playing",
+        "Roguelike"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/the_golden_caravan_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1908597579",
+      "title": "Brigador Killers Demo",
+      "slug": "brigador_killers_demo",
+      "developer": "Stellar Jockeys, Gausswerks",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Simulation",
+        "Sci-fi"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/brigador_killers_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1608528315",
+      "title": "Botlings Demo",
+      "slug": "botlings_demo",
+      "developer": "Fancy Raven Games",
+      "releaseYear": 2026,
+      "genres": [
+        "Strategy",
+        "Simulation",
+        "Sci-fi"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/botlings_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2141013707",
+      "title": "Magical Blush Demo",
+      "slug": "magical_blush_demo",
+      "developer": "Alkacer Game Studio",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Metroidvania"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/magical_blush_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1786501441",
+      "title": "Citadel Remonstered",
+      "slug": "citadel_remonstered",
+      "developer": "Virtual Design",
+      "releaseYear": 2026,
+      "genres": [
+        "Shooter",
+        "FPP",
+        "Sci-fi"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/citadel_remonstered",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": true,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1497931763",
+      "title": "Airport Contraband Demo",
+      "slug": "airport_contraband_demo",
+      "developer": "DRAGO entertainment, Titanite Games S.A.",
+      "releaseYear": 2026,
+      "genres": [
+        "Simulation",
+        "FPP",
+        "Roguelike"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/airport_contraband_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1518334805",
+      "title": "Kao the Kangaroo: Resurgence of the Volcano",
+      "slug": "kao_the_kangaroo_resurgence_of_the_volcano",
+      "developer": "Chaos Flask",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Platformer"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/kao_the_kangaroo_resurgence_of_the_volcano",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1825210715",
+      "title": "BLOK Demo",
+      "slug": "blok_demo",
+      "developer": "Pyotr Vozniak",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/blok_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1537868445",
+      "title": "GRIDbeat! Demo",
+      "slug": "gridbeat_demo",
+      "developer": "Ridiculous Games",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/gridbeat_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1182721388",
+      "title": "Astro Burn Demo",
+      "slug": "astro_burn_demo",
+      "developer": "Beyond The Pixels",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Arcade",
+        "Fighting"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/astro_burn_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1690540675",
+      "title": "Dungeons of DUSK Demo",
+      "slug": "dungeons_of_dusk_demo",
+      "developer": "68k Studios",
+      "releaseYear": 2026,
+      "genres": [
+        "Horror",
+        "Adventure",
+        "Role-playing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/dungeons_of_dusk_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1713102951",
+      "title": "Tenebris Somnia Demo",
+      "slug": "tenebris_somnia_demo",
+      "developer": "Andrés Borghi, Saibot Studios",
+      "releaseYear": 2026,
+      "genres": [
+        "Horror",
+        "Adventure",
+        "Survival"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/tenebris_somnia_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1480774293",
+      "title": "Void Dungeon Demo",
+      "slug": "void_dungeon_demo",
+      "developer": "TRIK Soft",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Role-playing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/void_dungeon_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1534002224",
+      "title": "After the Wane Demo",
+      "slug": "after_the_wane_demo",
+      "developer": "Nova-box",
+      "releaseYear": 2026,
+      "genres": [
+        "Adventure",
+        "Narrative",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/after_the_wane_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1935641905",
+      "title": "Price for Freedom: Gold and Sand Demo",
+      "slug": "price_for_freedom_gold_and_sand_demo",
+      "developer": "Team Dead Deer",
+      "releaseYear": 2026,
+      "genres": [
+        "Fantasy",
+        "Strategy",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/price_for_freedom_gold_and_sand_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1860104824",
+      "title": "Panzer Dragoon Zwei: Remake Demo",
+      "slug": "panzer_dragoon_zwei_remake_demo",
+      "developer": "Forever Entertainment S. A.",
+      "releaseYear": 2026,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/panzer_dragoon_zwei_remake_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1267603268",
+      "title": "Chapel 3-D: The Ascent",
+      "slug": "chapel_3d_the_ascent",
+      "developer": "Unfinished Games",
+      "releaseYear": 2026,
+      "genres": [
+        "Shooter",
+        "FPP",
+        "Fighting"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/chapel_3d_the_ascent",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1304876527",
+      "title": "Creature Kitchen Demo",
+      "slug": "creature_kitchen_demo",
+      "developer": "The Rat Zone",
+      "releaseYear": 2026,
+      "genres": [
+        "Simulation",
+        "Horror",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/creature_kitchen_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1662355381",
+      "title": "FRONT MISSION 3: Remake DEMO",
+      "slug": "front_mission_3_remake_demo",
+      "developer": "MegaPixel Studio S.A.",
+      "releaseYear": 2025,
+      "genres": [
+        "Role-playing",
+        "Sci-fi",
+        "Strategy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/front_mission_3_remake_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1535217367",
+      "title": "Golden Gate 2: Goddess Heart",
+      "slug": "golden_gate_2_goddess_heart",
+      "developer": "Golden Gate Team",
+      "releaseYear": 2025,
+      "genres": [
+        "Role-playing",
+        "Adventure",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/golden_gate_2_goddess_heart",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": true,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1149713962",
+      "title": "Super Meat Boy 3D Demo",
+      "slug": "super_meat_boy_3d_demo",
+      "developer": "Sluggerfly, Team Meat",
+      "releaseYear": 2025,
+      "genres": [
+        "Action",
+        "Combat",
+        "Platformer"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/super_meat_boy_3d_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1595922314",
+      "title": "S.T.A.L.K.E.R. G.A.M.M.A.",
+      "slug": "stalker_gamma",
+      "developer": "Grok",
+      "releaseYear": 2025,
+      "genres": [
+        "Shooter",
+        "FPP",
+        "Survival"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/stalker_gamma",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": true,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1408609197",
+      "title": "LoveR Kiss Endless Memories Demo",
+      "slug": "lover_kiss_endless_memories_demo",
+      "developer": "Dragami Games",
+      "releaseYear": 2025,
+      "genres": [
+        "Simulation",
+        "Narrative",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/lover_kiss_endless_memories_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1764447315",
+      "title": "Band of Crusaders Demo",
+      "slug": "band_of_crusaders_demo",
+      "developer": "Virtual Alchemy",
+      "releaseYear": 2025,
+      "genres": [
+        "Role-playing",
+        "Historical",
+        "Strategy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/band_of_crusaders_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1342670042",
+      "title": "Eyes Of The ElderWood Demo",
+      "slug": "eyes_of_the_elderwood_demo",
+      "developer": "Virtual Sanctuary",
+      "releaseYear": 2025,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Horror"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/eyes_of_the_elderwood_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2024073729",
+      "title": "Telegraphist 1920: Beats of War Demo",
+      "slug": "telegraphist_1920_beats_of_war_demo",
+      "developer": "Cubepotato Games",
+      "releaseYear": 2025,
+      "genres": [
+        "Simulation",
+        "Historical",
+        "Point-and-click"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/telegraphist_1920_beats_of_war_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1342076291",
+      "title": "Call of the Void",
+      "slug": "call_of_the_void",
+      "developer": "Rest in Pixels",
+      "releaseYear": 2025,
+      "genres": [
+        "Shooter",
+        "Action",
+        "Horror"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/call_of_the_void",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": true,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1485920598",
+      "title": "Nikoderiko: The Magical World Demo",
+      "slug": "nikoderiko_the_magical_world_demo",
+      "developer": "VEA Games",
+      "releaseYear": 2025,
+      "genres": [
+        "Action",
+        "Arcade",
+        "Platformer"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/nikoderiko_the_magical_world_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1214548169",
+      "title": "Martial Law: Our Spring Demo",
+      "slug": "martial_law_our_spring_demo",
+      "developer": "FIXER",
+      "releaseYear": 2025,
+      "genres": [
+        "Historical",
+        "Adventure",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/martial_law_our_spring_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1834699820",
+      "title": "The Mr. Rabbit Magic Show",
+      "slug": "the_mr_rabbit_magic_show",
+      "developer": "Rusty Lake",
+      "releaseYear": 2025,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/the_mr_rabbit_magic_show",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2126389668",
+      "title": "PRIM Demo",
+      "slug": "prim_demo",
+      "developer": "Common Colors, Application Systems Heidelberg",
+      "releaseYear": 2025,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Narrative"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/prim_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1522324376",
+      "title": "A Week in the Life of Asocial Giraffe Demo",
+      "slug": "a_week_in_the_life_of_asocial_giraffe_demo",
+      "developer": "Quail Button LLC",
+      "releaseYear": 2025,
+      "genres": [
+        "Adventure",
+        "Puzzle",
+        "Comedy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/a_week_in_the_life_of_asocial_giraffe_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1821725950",
+      "title": "Scott Whiskers: the Search for the Golden Cat Demo",
+      "slug": "scott_whiskers_the_search_for_the_golden_cat_demo",
+      "developer": "Fancy Factory",
+      "releaseYear": 2025,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/scott_whiskers_the_search_for_the_golden_cat_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1335887626",
+      "title": "Boxville 2 Demo",
+      "slug": "boxville_2_demo",
+      "developer": "Triomatica Games",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/boxville_2_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1435190833",
+      "title": "BROK - Natal Tail, A New Christmas",
+      "slug": "brok_the_investigator_natal_tail_a_new_christmas",
+      "developer": "COWCAT",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Detective-mystery",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/brok_the_investigator_natal_tail_a_new_christmas",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2024112511",
+      "title": "Captain Blood Demo",
+      "slug": "captain_blood_demo",
+      "developer": "Seawolf Studio, General Arcade",
+      "releaseYear": 2024,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Naval"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/captain_blood_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2073856718",
+      "title": "Hidden Capybaras with Orange and Pumpkins: Spooky Halloween Edition",
+      "slug": "hidden_capybaras_with_orange_and_pumpkins_spooky_halloween_edition",
+      "developer": "Whimsical Universes",
+      "releaseYear": 2024,
+      "genres": [
+        "Strategy",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/hidden_capybaras_with_orange_and_pumpkins_spooky_halloween_edition",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1282804855",
+      "title": "The Supper: New Blood Demo",
+      "slug": "the_supper_new_blood_demo",
+      "developer": "Octavi Navarro",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/the_supper_new_blood_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1804631901",
+      "title": "An Amazing Wizard Demo",
+      "slug": "an_amazing_wizard_demo",
+      "developer": "Tiny Goblins",
+      "releaseYear": 2024,
+      "genres": [
+        "Action",
+        "Roguelike",
+        "Metroidvania"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/an_amazing_wizard_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2100574330",
+      "title": "Baldur's Gate 3 Toolkit",
+      "slug": "baldurs_gate_3_toolkit",
+      "developer": "Larian Studios",
+      "releaseYear": 2024,
+      "genres": [
+        "Role-playing",
+        "Turn-based",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/baldurs_gate_3_toolkit",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1491728574",
+      "title": "Fallout: London",
+      "slug": "fallout_london",
+      "developer": "Team FOLON®",
+      "releaseYear": 2024,
+      "genres": [
+        "Role-playing",
+        "Action",
+        "Open World"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/fallout_london",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": true,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1187431124",
+      "title": "Whirlight - No Time To Trip - Demo",
+      "slug": "whirlight_no_time_to_trip_demo",
+      "developer": "imaginarylab",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/whirlight_no_time_to_trip_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1177232664",
+      "title": "Cyber Tile Demo",
+      "slug": "cyber_tile_demo",
+      "developer": "PixelHeroForge",
+      "releaseYear": 2024,
+      "genres": [
+        "Strategy",
+        "Turn-based",
+        "Roguelike"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/cyber_tile_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1078544961",
+      "title": "Beacon of Neyda Demo",
+      "slug": "beacon_of_neyda_demo",
+      "developer": "Ghost Creative Studio",
+      "releaseYear": 2024,
+      "genres": [
+        "Action",
+        "Strategy",
+        "Survival"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/beacon_of_neyda_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2058604816",
+      "title": "Whispers in the Moss Demo",
+      "slug": "whispers_in_the_moss_demo",
+      "developer": "Uncultured Games",
+      "releaseYear": 2024,
+      "genres": [
+        "Role-playing",
+        "Adventure",
+        "JRPG"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/whispers_in_the_moss_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1441199941",
+      "title": "The Witcher 3 REDkit",
+      "slug": "the_witcher_3_redkit",
+      "developer": "CD PROJEKT RED, Yigsoft",
+      "releaseYear": 2024,
+      "genres": [
+        "Role-playing",
+        "Action",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/the_witcher_3_redkit",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": true,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2009810577",
+      "title": "Lesson Learned: Cult of the Elizabeth",
+      "slug": "lesson_learned_cult_of_the_elizabeth",
+      "developer": "MadGamesmith",
+      "releaseYear": 2024,
+      "genres": [
+        "Historical",
+        "Strategy",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/lesson_learned_cult_of_the_elizabeth",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1242989985",
+      "title": "POOLS Demo",
+      "slug": "pools_demo",
+      "developer": "Tensori",
+      "releaseYear": 2024,
+      "genres": [
+        "Simulation",
+        "FPP",
+        "Mystery"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/pools_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1304623905",
+      "title": "Brownie's Adventure Demo",
+      "slug": "brownies_adventure_demo",
+      "developer": "Beardy Ramblin Games",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Comedy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/brownies_adventure_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1477733066",
+      "title": "FLAKE The Legend of Snowblind Demo",
+      "slug": "flake_the_legend_of_snowblind_demo",
+      "developer": "Duje Segvic",
+      "releaseYear": 2024,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Mystery"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/flake_the_legend_of_snowblind_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1446086708",
+      "title": "TEST TEST TEST",
+      "slug": "test_test_test",
+      "developer": "Mojiken",
+      "releaseYear": 2024,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/test_test_test",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1971122420",
+      "title": "Milo and the Christmas Gift",
+      "slug": "milo_and_the_christmas_gift",
+      "developer": "Johan Scherft",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/milo_and_the_christmas_gift",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1985013742",
+      "title": "DUSK HD",
+      "slug": "dusk_hd",
+      "developer": "New Blood Interactive",
+      "releaseYear": 2023,
+      "genres": [
+        "Shooter",
+        "Action",
+        "FPP"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/dusk_hd",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1106508737",
+      "title": "Bzzzt Demo",
+      "slug": "bzzzt_demo",
+      "developer": "KO.DLL",
+      "releaseYear": 2023,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Platformer"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/bzzzt_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2096457918",
+      "title": "America Rising 2 - Legacy of the Enclave",
+      "slug": "america_rising_2_legacy_of_the_enclave",
+      "developer": "Otellino Mods",
+      "releaseYear": 2023,
+      "genres": [
+        "Role-playing",
+        "Action",
+        "Open World"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/america_rising_2_legacy_of_the_enclave",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1810005965",
+      "title": "Roboplant Demo",
+      "slug": "roboplant_demo",
+      "developer": "Rebelpug",
+      "releaseYear": 2023,
+      "genres": [
+        "Strategy",
+        "Simulation",
+        "Managerial"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/roboplant_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1868685489",
+      "title": "The Mildew Children: Chapter 1",
+      "slug": "the_mildew_children_chapter_1",
+      "developer": "The Growing Stones",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Mystery"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/the_mildew_children_chapter_1",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2106125405",
+      "title": "Haunted House Renovator Demo",
+      "slug": "haunted_house_renovator_demo",
+      "developer": "Image Power S.A.",
+      "releaseYear": 2023,
+      "genres": [
+        "Simulation",
+        "Adventure",
+        "Horror"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/haunted_house_renovator_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1133354501",
+      "title": "Testimony of HELP",
+      "slug": "testimony_of_help",
+      "developer": "Connected Realities",
+      "releaseYear": 2023,
+      "genres": [
+        "Historical",
+        "Adventure",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/testimony_of_help",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2036006171",
+      "title": "Helping the Hotties Demo",
+      "slug": "helping_the_hotties_demo",
+      "developer": "xRedGames",
+      "releaseYear": 2023,
+      "genres": [
+        "Role-playing",
+        "Simulation",
+        "Narrative"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/helping_the_hotties_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2006483788",
+      "title": "Towerful Defense: A Rogue TD Demo",
+      "slug": "towerful_defense_a_rogue_td_demo",
+      "developer": "Mini Fun Games",
+      "releaseYear": 2023,
+      "genres": [
+        "Strategy",
+        "Action",
+        "Roguelike"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/towerful_defense_a_rogue_td_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1112551127",
+      "title": "Sym.BIOS: Torn Asunder Demo",
+      "slug": "symbios_torn_asunder_demo",
+      "developer": "Cassiopeia Developments",
+      "releaseYear": 2023,
+      "genres": [
+        "Sci-fi",
+        "Adventure",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/symbios_torn_asunder_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1772821798",
+      "title": "The Life of a Magical Circle",
+      "slug": "the_life_of_a_magical_circle",
+      "developer": "Solideo",
+      "releaseYear": 2023,
+      "genres": [
+        "Action",
+        "Roguelike"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/the_life_of_a_magical_circle",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1396410642",
+      "title": "Typhon: Bot vs Bot Demo",
+      "slug": "typhon_bot_vs_bot_demo",
+      "developer": "Brightshade Games",
+      "releaseYear": 2023,
+      "genres": [
+        "Strategy",
+        "Combat",
+        "Sci-fi"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/typhon_bot_vs_bot_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1493813128",
+      "title": "Below the Stone Demo",
+      "slug": "below_the_stone_demo",
+      "developer": "Strollart",
+      "releaseYear": 2023,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Roguelike"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/below_the_stone_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1496783574",
+      "title": "Cats Hidden in Paris",
+      "slug": "cats_hidden_in_paris",
+      "developer": "Travellin Cats",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Puzzle",
+        "Hidden Object"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/cats_hidden_in_paris",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": true,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1190864704",
+      "title": "Glowing Stones : Heroes' Awakening Demo",
+      "slug": "glowing_stones_heroes_awakening_demo",
+      "developer": "MoonLightDevCorp",
+      "releaseYear": 2023,
+      "genres": [
+        "Action",
+        "Virtual life",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/glowing_stones_heroes_awakening_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1301609073",
+      "title": "The Valiant Multiplayer Demo",
+      "slug": "the_valiant_demo",
+      "developer": "Kite Games",
+      "releaseYear": 2023,
+      "genres": [
+        "Strategy",
+        "Tactical",
+        "Role-playing"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/the_valiant_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1677624442",
+      "title": "Soccer Kids Alpha",
+      "slug": "soccer_kids",
+      "developer": "Acid Wizard Studio",
+      "releaseYear": 2023,
+      "genres": [
+        "Sports",
+        "Strategy",
+        "Soccer"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/soccer_kids",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1323995678",
+      "title": "Trepang2 Demo",
+      "slug": "trepang2_demo",
+      "developer": "Trepang Studios",
+      "releaseYear": 2023,
+      "genres": [
+        "Shooter",
+        "Action",
+        "FPP"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/trepang2_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1501803768",
+      "title": "South Scrimshaw, Part One",
+      "slug": "south_scrimshaw_part_one",
+      "developer": "Nathan O. Marsh",
+      "releaseYear": 2023,
+      "genres": [
+        "Sci-fi",
+        "Adventure",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/south_scrimshaw_part_one",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": true,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1335318851",
+      "title": "Repella Fella Demo",
+      "slug": "repella_fella_demo",
+      "developer": "Misadventurous",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Comedy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/repella_fella_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2109347088",
+      "title": "TailQuest Defense Demo",
+      "slug": "tailquest_defense_demo",
+      "developer": "Kivano",
+      "releaseYear": 2023,
+      "genres": [
+        "Action",
+        "Strategy",
+        "Exploration"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/tailquest_defense_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1987778858",
+      "title": "Hauma - A Detective Noir Story Demo",
+      "slug": "hauma_a_detective_noir_story_demo",
+      "developer": "SenAm Games",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Detective-mystery",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/hauma_a_detective_noir_story_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1810161217",
+      "title": "Coffee Talk Episode 2: Hibiscus & Butterfly Demo",
+      "slug": "coffee_talk_episode_2_hibiscus_butterfly_demo",
+      "developer": "Toge Productions",
+      "releaseYear": 2023,
+      "genres": [
+        "Simulation",
+        "Adventure",
+        "Narrative"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/coffee_talk_episode_2_hibiscus_butterfly_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1320594532",
+      "title": "Baby Storm Demo",
+      "slug": "baby_storm_demo",
+      "developer": "Baby Corp",
+      "releaseYear": 2023,
+      "genres": [
+        "Action",
+        "Simulation",
+        "Comedy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/baby_storm_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1149708190",
+      "title": "Shardpunk - Demo",
+      "slug": "shardpunk_verminfall_demo",
+      "developer": "Clockwork Pile",
+      "releaseYear": 2023,
+      "genres": [
+        "Role-playing",
+        "Turn-based",
+        "Sci-fi"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/shardpunk_verminfall_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1691128039",
+      "title": "Shogun Showdown: Prologue",
+      "slug": "shogun_showdown_prologue",
+      "developer": "Roboatino",
+      "releaseYear": 2023,
+      "genres": [
+        "Strategy",
+        "Turn-based",
+        "Roguelike"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/shogun_showdown_prologue",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1515119442",
+      "title": "Windy Meadow Remaster Demo",
+      "slug": "windy_meadow_remaster_demo",
+      "developer": "Moral Anxiety Studio",
+      "releaseYear": 2023,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/windy_meadow_remaster_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1078724394",
+      "title": "Dr. Fetus' Mean Meat Machine DEMO",
+      "slug": "dr_fetus_mean_meat_machine_demo",
+      "developer": "Headup Games",
+      "releaseYear": 2023,
+      "genres": [
+        "Action",
+        "Platformer",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/dr_fetus_mean_meat_machine_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1619245923",
+      "title": "Bullet Runner: The First Slaughter",
+      "slug": "bullet_runner_the_first_slaughter",
+      "developer": "Kami Games",
+      "releaseYear": 2023,
+      "genres": [
+        "Shooter",
+        "Action",
+        "Shoot 'em Up"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/bullet_runner_the_first_slaughter",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1829195264",
+      "title": "Daydream: Forgotten Sorrow Demo",
+      "slug": "daydream_forgotten_sorrow_demo",
+      "developer": "Frozen line",
+      "releaseYear": 2023,
+      "genres": [
+        "Platformer",
+        "Adventure",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/daydream_forgotten_sorrow_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1526229423",
+      "title": "Gravewood High",
+      "slug": "gravewood_high",
+      "developer": "HeroCraft",
+      "releaseYear": 2023,
+      "genres": [
+        "Horror",
+        "Adventure",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/gravewood_high",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1420065351",
+      "title": "The Symbiant Demo",
+      "slug": "the_symbiant_demo",
+      "developer": "HeartCore Dev",
+      "releaseYear": 2023,
+      "genres": [
+        "Sci-fi",
+        "Adventure",
+        "Visual Novel"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/the_symbiant_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1831618557",
+      "title": "Hank: Straightjacket",
+      "slug": "hank_straightjacket",
+      "developer": "My Next Games",
+      "releaseYear": 2023,
+      "genres": [
+        "TPP",
+        "Adventure",
+        "Stealth"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/hank_straightjacket",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1755004053",
+      "title": "8-Bit Adventures 2: Demo",
+      "slug": "8bit_adventures_2_demo",
+      "developer": "Critical Games",
+      "releaseYear": 2023,
+      "genres": [
+        "Role-playing",
+        "Adventure",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/8bit_adventures_2_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1542190742",
+      "title": "Bloody Hell",
+      "slug": "bloody_hell",
+      "developer": "Pun Intended",
+      "releaseYear": 2023,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/bloody_hell",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": true,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1803968758",
+      "title": "Crystals Of Irm Demo",
+      "slug": "crystals_of_irm_demo",
+      "developer": "David Schütze",
+      "releaseYear": 2023,
+      "genres": [
+        "Role-playing",
+        "Action",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/crystals_of_irm_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2047947909",
+      "title": "Colossal Cave Demo",
+      "slug": "colossal_cave_demo",
+      "developer": "Cygnus Entertainment",
+      "releaseYear": 2023,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Exploration"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/colossal_cave_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1077743928",
+      "title": "Szybowcowa '87",
+      "slug": "szybowcowa_87",
+      "developer": "Pictureworks",
+      "releaseYear": 2022,
+      "genres": [
+        "Simulation",
+        "Historical",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/szybowcowa_87",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1103034679",
+      "title": "Snowtopia Demo",
+      "slug": "snowtopia_demo",
+      "developer": "TeaForTwo",
+      "releaseYear": 2022,
+      "genres": [
+        "Simulation",
+        "Strategy",
+        "Managerial"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/snowtopia_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1803215870",
+      "title": "McPixel 3 Demo",
+      "slug": "mcpixel_3_demo",
+      "developer": "Sos Sosowski",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Point-and-click"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/mcpixel_3_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1077250898",
+      "title": "Spirits of Baciu - Prologue",
+      "slug": "spirits_of_baciu_prologue",
+      "developer": "Horns Level Up Games",
+      "releaseYear": 2022,
+      "genres": [
+        "Platformer",
+        "Adventure",
+        "Point-and-click"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/spirits_of_baciu_prologue",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2024133551",
+      "title": "Lunistice Demo",
+      "slug": "lunistice_demo",
+      "developer": "A Grumpy Fox",
+      "releaseYear": 2022,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Platformer"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/lunistice_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1195371230",
+      "title": "Astro Colony Demo",
+      "slug": "astro_colony_demo",
+      "developer": "Terad Games",
+      "releaseYear": 2022,
+      "genres": [
+        "Simulation",
+        "Building",
+        "Managerial"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/astro_colony_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1399656994",
+      "title": "It's a Wrap! Demo",
+      "slug": "its_a_wrap_demo",
+      "developer": "Chanko Studios",
+      "releaseYear": 2022,
+      "genres": [
+        "Action",
+        "Platformer",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/its_a_wrap_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1448010592",
+      "title": "Zid Journey DEMO",
+      "slug": "zid_journey_demo",
+      "developer": "Azure Mountain",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Exploration"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/zid_journey_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1965145755",
+      "title": "NecroBouncer: Prologue",
+      "slug": "necrobouncer_prologue",
+      "developer": "Alchemy Sheep",
+      "releaseYear": 2022,
+      "genres": [
+        "Action",
+        "Roguelike"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/necrobouncer_prologue",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1440224935",
+      "title": "LEGO® Bricktales DEMO",
+      "slug": "lego_bricktales_demo",
+      "developer": "ClockStone",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Building",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/lego_bricktales_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1632726421",
+      "title": "Ozymandias: Bronze Age Empire Sim DEMO",
+      "slug": "ozymandias_bronze_age_empire_sim_demo",
+      "developer": "The Secret Games Company",
+      "releaseYear": 2022,
+      "genres": [
+        "Simulation",
+        "Turn-based",
+        "Historical"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/ozymandias_bronze_age_empire_sim_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1703289453",
+      "title": "UNDETECTED Demo",
+      "slug": "undetected_demo",
+      "developer": "Antonio Freyre",
+      "releaseYear": 2022,
+      "genres": [
+        "Action",
+        "Stealth"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/undetected_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1435095696",
+      "title": "Gamedec - Definitive Edition - Free Characters Bundle",
+      "slug": "gamedec_definitive_edition_free_characters_bundle",
+      "developer": "Anshar Studios",
+      "releaseYear": 2022,
+      "genres": [
+        "Role-playing",
+        "Adventure",
+        "Sci-fi"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/gamedec_definitive_edition_free_characters_bundle",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1728887675",
+      "title": "Chasm: The Rift Demo",
+      "slug": "chasmtherift_demo",
+      "developer": "Action Forms, General Arcade",
+      "releaseYear": 2022,
+      "genres": [
+        "Shooter",
+        "FPP",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/chasmtherift_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1189416289",
+      "title": "Flashout 3 Demo",
+      "slug": "flashout_3_demo",
+      "developer": "Jujubee S.A.",
+      "releaseYear": 2022,
+      "genres": [
+        "Racing",
+        "Combat",
+        "Sci-fi"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/flashout_3_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1830294521",
+      "title": "Diluvian Winds: Prologue",
+      "slug": "diluvian_winds_prologue",
+      "developer": "Alambik Studio",
+      "releaseYear": 2022,
+      "genres": [
+        "Role-playing",
+        "Simulation"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/diluvian_winds_prologue",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1563735310",
+      "title": "Absolute Tactics: Daughters of Mercy Demo",
+      "slug": "absolute_tactics_daughters_of_mercy_demo",
+      "developer": "Curious Fate",
+      "releaseYear": 2022,
+      "genres": [
+        "Strategy",
+        "Turn-based",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/absolute_tactics_daughters_of_mercy_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1371608867",
+      "title": "Roadwarden Demo",
+      "slug": "roadwarden_demo",
+      "developer": "Moral Anxiety Studio",
+      "releaseYear": 2022,
+      "genres": [
+        "Role-playing",
+        "Adventure",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/roadwarden_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1091201073",
+      "title": "Nine Noir Lives Demo",
+      "slug": "nine_noir_lives_demo",
+      "developer": "Silvernode Studios",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/nine_noir_lives_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2121564020",
+      "title": "Flashout 3D: Enhanced Edition",
+      "slug": "flashout_3d_enhanced_edition",
+      "developer": "Jujubee S.A.",
+      "releaseYear": 2022,
+      "genres": [
+        "Racing",
+        "Combat",
+        "Sci-fi"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/flashout_3d_enhanced_edition",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": true,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1876546888",
+      "title": "Fall of Porcupine: Prologue",
+      "slug": "fall_of_porcupine_prologue",
+      "developer": "Critical Rabbit",
+      "releaseYear": 2022,
+      "genres": [
+        "Platformer",
+        "Adventure",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/fall_of_porcupine_prologue",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1921529429",
+      "title": "Mira and the Legend of the Djinns Demo",
+      "slug": "mira_and_the_legend_of_the_djinns_demo",
+      "developer": "littleknightgames",
+      "releaseYear": 2022,
+      "genres": [
+        "Platformer",
+        "Adventure",
+        "Metroidvania"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/mira_and_the_legend_of_the_djinns_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2135364783",
+      "title": "A Tale of Paper Demo",
+      "slug": "a_tale_of_paper_demo",
+      "developer": "Open House Games",
+      "releaseYear": 2022,
+      "genres": [
+        "Platformer",
+        "Adventure",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/a_tale_of_paper_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2141428273",
+      "title": "Frail Hearts: Versicorae Domlion Demo",
+      "slug": "frail_hearts_versicorae_domlion_demo",
+      "developer": "Sezhes",
+      "releaseYear": 2022,
+      "genres": [
+        "Role-playing",
+        "Visual Novel",
+        "JRPG"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/frail_hearts_versicorae_domlion_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2143183887",
+      "title": "Illuminaria Demo",
+      "slug": "illuminaria_demo",
+      "developer": "Selva Interactive",
+      "releaseYear": 2022,
+      "genres": [
+        "Strategy",
+        "Simulation",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/illuminaria_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1415716422",
+      "title": "Vanaris Tactics Demo",
+      "slug": "vanaris_tactics_demo",
+      "developer": "Matheus Reis",
+      "releaseYear": 2022,
+      "genres": [
+        "Role-playing",
+        "Turn-based",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/vanaris_tactics_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1075009217",
+      "title": "Hell Pie Demo",
+      "slug": "hell_pie_demo",
+      "developer": "Sluggerfly",
+      "releaseYear": 2022,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/hell_pie_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1985215349",
+      "title": "Powers in the Basement",
+      "slug": "powers_in_the_basement",
+      "developer": "Illiterate Code Games",
+      "releaseYear": 2022,
+      "genres": [
+        "Adventure",
+        "Point-and-click",
+        "Narrative"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/powers_in_the_basement",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": true,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1359778856",
+      "title": "The Tale of Bistun Demo",
+      "slug": "the_tale_of_bistun_demo",
+      "developer": "Black Cube Games",
+      "releaseYear": 2022,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/the_tale_of_bistun_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1555101529",
+      "title": "Card Shark Demo",
+      "slug": "card_shark_demo",
+      "developer": "Nerial",
+      "releaseYear": 2022,
+      "genres": [
+        "Historical",
+        "Adventure",
+        "Card Game"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/card_shark_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1844659490",
+      "title": "A.I.D. - Artificial Intelligence Defence Demo",
+      "slug": "aid_artificial_intelligence_defence_demo",
+      "developer": "Hydra Games, Yellow Reptiles",
+      "releaseYear": 2022,
+      "genres": [
+        "Strategy",
+        "Real-time",
+        "Tactical"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/aid_artificial_intelligence_defence_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1159146122",
+      "title": "Destroy All Humans! Clone Carnage",
+      "slug": "destroy_all_humans_clone_carnage",
+      "developer": "THQ Nordic GmbH",
+      "releaseYear": 2022,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-fi"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/destroy_all_humans_clone_carnage",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1516699230",
+      "title": "Fabled Lands Demo",
+      "slug": "fabled_lands_demo",
+      "developer": "Prime Games",
+      "releaseYear": 2022,
+      "genres": [
+        "Role-playing",
+        "Adventure",
+        "Open World"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/fabled_lands_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "1621826290",
+      "title": "Hellslave Demo",
+      "slug": "hellslave_demo",
+      "developer": "ARS GOETIA",
+      "releaseYear": 2022,
+      "genres": [
+        "Role-playing",
+        "Turn-based",
+        "Fantasy"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/hellslave_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    },
+    {
+      "source": "gog",
+      "sourceId": "2067605043",
+      "title": "Sonority Demo",
+      "slug": "sonority_demo",
+      "developer": "Hanging Gardens Interactive",
+      "releaseYear": 2022,
+      "genres": [
+        "Fantasy",
+        "Adventure",
+        "Puzzle"
+      ],
+      "platforms": [
+        "PC"
+      ],
+      "freeType": "Free to Keep",
+      "price": {
+        "original": 0.0,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "storeUrl": "https://www.gog.com/en/game/sonority_demo",
+      "officialUrl": null,
+      "description": null,
+      "confidence": "confirmed",
+      "reportable": false,
+      "fetchedAt": "2026-11-29T14:08:16Z"
+    }
+  ],
+  "giveaways": [
+    {
+      "source": "gog",
+      "title": "Dead Age 2",
+      "slug": "dead_age_2",
+      "storeUrl": "https://www.gog.com/en/game/dead_age_2",
+      "price": {
+        "original": 17.99,
+        "now": 0.0,
+        "currency": "USD"
+      },
+      "claimStarts": null,
+      "claimEnds": null,
+      "confidence": "confirmed",
+      "note": "页面写着 Now on giveaway，但 GOG 不公开截止时间——去商店页看倒计时"
+    }
+  ],
+  "skipped": []
+}

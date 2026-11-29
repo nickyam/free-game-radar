@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Game Library — Free Game Radar</title>
+  <meta name="description" content="Browse every free game on the radar. Filter by genre, platform, access type, and popularity across PC, PlayStation, Xbox, Switch, and mobile.">
+  <meta name="theme-color" content="#06080b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Free Game Radar">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Game Library — Free Game Radar">
+  <meta property="og:description" content="Browse every free game on the radar. Filter by genre, platform, access type, and popularity across PC, PlayStation, Xbox, Switch, and mobile.">
+  <meta property="og:url" content="/games.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="canonical" href="/games.html">
+  <link rel="alternate" hreflang="en" href="/games.html">
+  <link rel="alternate" hreflang="zh-Hans" href="/zh/games.html">
+  <link rel="alternate" hreflang="x-default" href="/games.html">
+</head>
+<body data-page="library" data-base="">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"></path><path d="M20 4 10 14"></path><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"></path></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"></path></symbol>
+    <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="4.5"></circle><path d="M12 12 19 6"></path><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"></circle></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"></path></symbol>
+    <symbol id="i-controller" viewBox="0 0 24 24"><path d="M7 8h10a4 4 0 0 1 3.9 4.9l-.8 4a3 3 0 0 1-5.2 1.3L13.5 17h-3l-1.4 1.2A3 3 0 0 1 3.9 16.9l-.8-4A4 4 0 0 1 7 8Z"></path><path d="M8 11v3M6.5 12.5h3M16 12h.01M18 13.5h.01"></path></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Free Game Radar — home">
+        <svg class="brand__mark" aria-hidden="true"><use href="#i-radar"></use></svg>
+        <span class="brand__text">Free Game <em>Radar</em></span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+        <a href="index.html">Discover</a>
+        <a href="games.html" aria-current="page">Library</a>
+        <a href="index.html#rankings">Rankings</a>
+        <a href="about.html">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-search-trigger aria-label="Search games">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        </button>
+        <a class="lang-switch" href="zh/games.html" hreflang="zh-Hans" lang="zh-Hans" aria-label="Switch to Chinese">中文</a>
+        <a class="btn btn--primary btn--sm header-cta" href="games.html">Browse games</a>
+        <button class="menu-btn" type="button" aria-controls="siteNav" aria-expanded="false" aria-label="Open menu">
+          <svg class="icon icon--menu" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="icon icon--close" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div>
+          <p class="eyebrow">The library <span class="eyebrow__divider">/</span> Updated <span id="libraryUpdated">Nov 28, 2026</span></p>
+          <h1>All free games,<br><span class="accent">one radar.</span></h1>
+          <p class="page-hero__lede">Every title below can be started without paying up front. Use the filters to narrow by access, genre, platform, or radar score.</p>
+        </div>
+        <div class="page-hero__stat">
+          <span id="libraryTotal">33</span>
+          <p>games tracked</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--library">
+      <div class="container">
+        <div class="filter-panel filter-panel--library" id="filterPanel">
+          <div class="filter-panel__top">
+            <div class="filter-search">
+              <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+              <label class="sr-only" for="librarySearch">Filter games</label>
+              <input id="librarySearch" type="search" placeholder="Filter by name, genre, developer…" autocomplete="off">
+            </div>
+            <div class="filter-selects">
+              <label class="select-wrap">
+                <span>Popularity</span>
+                <select id="popularityFilter">
+                  <option value="0">Any score</option>
+                  <option value="90">90+ · On fire</option>
+                  <option value="80">80+ · Strong</option>
+                  <option value="70">70+ · Rising</option>
+                </select>
+              </label>
+              <label class="select-wrap">
+                <span>Sort by</span>
+                <select id="sortFilter">
+                  <option value="popular">Popularity</option>
+                  <option value="newest">Recently added</option>
+                  <option value="release">Release year</option>
+                  <option value="az">A–Z</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-row__label">Access</span>
+            <div class="segmented" id="freeTypeFilter" role="group" aria-label="Free access type">
+              <button type="button" class="is-active" data-free-type="all">All</button>
+              <button type="button" data-free-type="Free to Play">Free to play</button>
+              <button type="button" data-free-type="Free to Keep">Free to keep</button>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-row__label">Genre</span>
+            <div class="chip-row" id="genreChips" role="group" aria-label="Filter by genre"></div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-row__label">Platform</span>
+            <div class="chip-row" id="platformChips" role="group" aria-label="Filter by platform"></div>
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <p id="resultCount" aria-live="polite">Loading games…</p>
+          <button type="button" class="text-btn" id="resetFilters">Reset filters</button>
+        </div>
+
+        <div class="game-grid game-grid--library" id="gameGrid"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <svg class="empty-state__icon" aria-hidden="true"><use href="#i-radar"></use></svg>
+          <h3>No signals found</h3>
+          <p>Try a different genre, platform, or a broader search term.</p>
+          <button type="button" class="btn btn--ghost" id="emptyReset">Clear filters</button>
+        </div>
+
+        <div class="load-more-wrap">
+          <button type="button" class="btn btn--ghost" id="loadMore">Show more games</button>
+        </div>
+
+        <div class="collection-links">
+          <div class="tag-block">
+            <h2>Browse by genre</h2>
+            <div class="tag-block__items"><a class="chip" href="genre/action-rpg.html">Action RPG</a><a class="chip" href="genre/adventure.html">Adventure</a><a class="chip" href="genre/battle-royale.html">Battle Royale</a><a class="chip" href="genre/card.html">Card</a><a class="chip" href="genre/hero-shooter.html">Hero Shooter</a><a class="chip" href="genre/mmorpg.html">MMORPG</a><a class="chip" href="genre/moba.html">MOBA</a><a class="chip" href="genre/party.html">Party</a><a class="chip" href="genre/platformer.html">Platformer</a><a class="chip" href="genre/sandbox.html">Sandbox</a><a class="chip" href="genre/shooter.html">Shooter</a><a class="chip" href="genre/simulation.html">Simulation</a><a class="chip" href="genre/strategy.html">Strategy</a><a class="chip" href="genre/survival.html">Survival</a></div>
+          </div>
+          <div class="tag-block">
+            <h2>Browse by platform</h2>
+            <div class="tag-block__items"><a class="chip" href="platform/pc.html">PC</a><a class="chip" href="platform/playstation.html">PlayStation</a><a class="chip" href="platform/xbox.html">Xbox</a><a class="chip" href="platform/switch.html">Switch</a><a class="chip" href="platform/mobile.html">Mobile</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Free Game Radar — home">
+          <svg class="brand__mark" aria-hidden="true"><use href="#i-radar"></use></svg>
+          <span class="brand__text">Free Game <em>Radar</em></span>
+        </a>
+        <p>Tracking the best games that cost nothing. Independent, curated, and built for players who would rather browse than pay.</p>
+      </div>
+      <div class="footer-col">
+        <h2>Browse</h2>
+        <a href="games.html">All games</a>
+        <a href="games.html?free=Free%20to%20Play">Free to play</a>
+        <a href="games.html?free=Free%20to%20Keep">Free to keep</a>
+        <a href="games.html?sort=popular">Top rated</a>
+      </div>
+      <div class="footer-col">
+        <h2>Platforms</h2>
+        <a href="platform/pc.html">PC</a>
+        <a href="platform/playstation.html">PlayStation</a>
+        <a href="platform/xbox.html">Xbox</a>
+        <a href="platform/switch.html">Switch</a>
+        <a href="platform/mobile.html">Mobile</a>
+      </div>
+      <div class="footer-col">
+        <h2>About</h2>
+        <a href="about.html">What this is</a>
+        <a href="about.html#selection">How we select games</a>
+        <a href="about.html#data">Data &amp; sources</a>
+        <a href="about.html#contact">Contact</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Free Game Radar. Game names and trademarks belong to their respective owners.</p>
+      <p class="mono">NO PAID PLACEMENTS · NO ACCOUNT REQUIRED</p>
+    </div>
+  </footer>
+
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

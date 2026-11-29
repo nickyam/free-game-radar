@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  launchd agent for the daily free-game review run.
+
+  Install once:
+      cp launchd/com.thurn.free-game-radar.plist ~/Library/LaunchAgents/
+      launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.thurn.free-game-radar.plist
+
+  Check it:
+      launchctl print gui/$(id -u)/com.thurn.free-game-radar | head -20
+
+  Run it now, without waiting for 09:15:
+      launchctl kickstart -k gui/$(id -u)/com.thurn.free-game-radar
+
+  Remove it:
+      launchctl bootout gui/$(id -u)/com.thurn.free-game-radar
+
+  If the Mac is asleep at 09:15 the job runs when it wakes; launchd coalesces a
+  missed StartCalendarInterval rather than skipping the day.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.thurn.free-game-radar</string>
+
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/thurn/Documents/GitHub/free-game-radar/scripts/daily-fetch.sh</string>
+  </array>
+
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>9</integer>
+    <key>Minute</key>
+    <integer>15</integer>
+  </dict>
+
+  <key>WorkingDirectory</key>
+  <string>/Users/thurn/Documents/GitHub/free-game-radar</string>
+
+  <key>StandardOutPath</key>
+  <string>/Users/thurn/Documents/GitHub/free-game-radar/logs/launchd.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/thurn/Documents/GitHub/free-game-radar/logs/launchd.log</string>
+
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>PATH</key>
+    <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+    <!-- 可选：填一个 webhook 就会额外推一条消息，留空则只有系统通知
+    <key>FGR_WEBHOOK</key>
+    <string>https://api.telegram.org/bot<token>/sendMessage?chat_id=<id>&amp;text=</string>
+    -->
+  </dict>
+
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>

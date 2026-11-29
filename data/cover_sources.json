@@ -1,0 +1,105 @@
+{
+  "$comment": [
+    "Cover art for the games that have no usable Steam capsule. enrich.py downloads these",
+    "into assets/covers/ and writes the path into data/enrich.json; Steam capsules remain",
+    "the default for every game not listed here.",
+    "",
+    "Every URL is pinned by hand on purpose. Scraping each publisher's og:image at build time",
+    "looks tidier but silently picks the wrong picture: zenless.hoyoverse.com serves a Honkai:",
+    "Star Rail banner as its og:image, and store.epicgames.com answers non-browser clients with",
+    "a Cloudflare challenge. A pin that 404s shows up as 'cover 404' in the run report, which is",
+    "recoverable; a wrong picture on the card is not.",
+    "",
+    "These URLs rot. Two of them carry a build hash (hearthstone, brawl-stars) and will break the",
+    "next time the publisher redeploys, and the Steam CDN can move a delisted app's art. When a",
+    "cover goes missing, open the game's official page, copy the og:image, and replace the url",
+    "here — then rerun: python3 enrich.py --only <id> --refresh"
+  ],
+  "games": {
+    "0-ad": {
+      "url": "https://play0ad.com/wp-content/gallery/screenshots/BabylonParadise_hu_41ee1bf3e406447c.webp",
+      "source": "play0ad.com",
+      "note": "Hero screenshot on Wildfire Games' own site, 2000x1125. 0 A.D. is open source and ships no store capsule."
+    },
+    "astros-playroom": {
+      "url": "https://image.api.playstation.com/vulcan/ap/rnd/202502/1908/3d17c33239dab88c7e2f24af50140b3f6fa555e6030d5704.png?w=1920",
+      "source": "PlayStation Store",
+      "note": "PS5 pack art, square 1024. Cropped to 16:9 by CSS; Astro sits centred so the crop keeps him."
+    },
+    "brawl-stars": {
+      "url": "https://supercell.com/_next/static/media/games_thumbnail_brawlstars.59dcf516.jpg",
+      "source": "supercell.com",
+      "note": "Supercell's own games-grid thumbnail, 1500x1130. Filename carries a build hash — expect to re-pin after a site deploy."
+    },
+    "call-of-duty-mobile": {
+      "url": "https://imgs.callofduty.com/content/dam/atvi/callofduty/cod-touchui/mobile/meta/CODM_Meta.webp",
+      "source": "callofduty.com",
+      "note": "The mobile page's share image, 1920x1080."
+    },
+    "cave-story": {
+      "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/200900/capsule_616x353.jpg",
+      "source": "Steam (Cave Story+)",
+      "note": "Key art of the paid Cave Story+ release, used only as artwork for the freeware original — no Steam player data is shown for this record."
+    },
+    "fall-guys": {
+      "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/1097150/capsule_616x353.jpg",
+      "source": "Steam (delisted)",
+      "note": "Store page is gone but the CDN still serves the capsule. Pinned because Epic's own storefront answers this client with 403."
+    },
+    "fortnite": {
+      "url": "https://cdn2.unrealengine.com/en-fn-og-42-10-c1sx-egs-launcher-blade-2560x1440-2560x1440-319ff81b274e.jpg",
+      "source": "Epic content API",
+      "note": "Launcher key art pulled from store-content.ak.epicgames.com, 2560x1440. fortnite.com itself returns 403 to non-browser clients."
+    },
+    "genshin-impact": {
+      "url": "https://upload-static.hoyoverse.com/hk4e/upload/fb/common.jpg",
+      "source": "genshin.hoyoverse.com",
+      "note": "The site's own share image, 1200x630."
+    },
+    "hearthstone": {
+      "url": "https://d39zum0jwvcigt.cloudfront.net/_next/static/images/default-475d770302527dbab7708dca2af05afd.jpg",
+      "source": "hearthstone.blizzard.com",
+      "note": "Blizzard's default share image, 1200x628. Hashed filename — re-pin if Blizzard redeploys."
+    },
+    "league-of-legends": {
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/f0af4b4a21dfd7efa142ae3e51290b5c3863ad2b-1920x1080.jpg?fm=jpg&w=1600",
+      "source": "leagueoflegends.com",
+      "note": "Season key art from Riot's CDN. The site's og:image is only 837x469, so this pulls the 1920x1080 hero at 1600 wide instead."
+    },
+    "overwatch-2": {
+      "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/2357570/capsule_616x353.jpg",
+      "source": "Steam (delisted)",
+      "note": "Capsule of an app whose store page is region-locked; art only, no Steam numbers on the page."
+    },
+    "pokemon-unite": {
+      "url": "https://unite.pokemon.com/images/share-fb.jpg",
+      "source": "unite.pokemon.com",
+      "note": "Official share image, 1200x630."
+    },
+    "rocket-league": {
+      "url": "https://cdn.cloudflare.steamstatic.com/steam/apps/252950/capsule_616x353.jpg",
+      "source": "Steam (delisted)",
+      "note": "Delisted store page still serves its capsule. rocketleague.com answers 403 and Epic's product page only returns DLC packs."
+    },
+    "teamfight-tactics": {
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/d63adacd93e313c1e61bbeb2eb37d8c4ca85848d-1920x1080.jpg?fm=jpg&w=1600",
+      "source": "teamfighttactics.leagueoflegends.com",
+      "note": "Logotype banner, which is how TFT brands itself — there is no character key art on the site's share tags."
+    },
+    "valorant": {
+      "url": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/296cff0d10e916f8a529ec9b60da134f0c80a448-1920x1080.png?fm=jpg&w=1600&q=78",
+      "source": "playvalorant.com",
+      "note": "Agent key art from Riot's CDN, converted to JPEG at 1600 wide. The site's og:image is a 128x128 icon upscaled to 1200x630 and is unusably soft."
+    },
+    "wuthering-waves": {
+      "url": "https://yt3.googleusercontent.com/OX16nk76ltYnWUJ8Klzf-s62CThAMMJ3KRbLdbtGWDPHkXVtZS7uMpsuCO-vWJuI_CUmsCfI7A=w1280-rj",
+      "source": "Official YouTube channel",
+      "note": "Channel art for the 'Lilies, A Dying Dream' update. kurogames.com renders its whole site client-side and exposes no og:image, and the PS Store only has supply-box add-on tiles."
+    },
+    "zenless-zone-zero": {
+      "url": "https://i.ytimg.com/vi/hVW9NbVfHbw/maxresdefault.jpg",
+      "source": "Official YouTube channel",
+      "note": "Cast key art with the ZZZ logotype, 1280x720. The game's own og:image is a Honkai: Star Rail banner — do not trust it."
+    }
+  }
+}

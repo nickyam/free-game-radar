@@ -1,0 +1,44 @@
+{
+  "source": "psplus",
+  "kind": "announcement",
+  "feed": "https://blog.playstation.com/tag/playstation-plus/feed/",
+  "label": "PS Plus monthly",
+  "note": "需要 PS Plus 会员才能领取，且只在订阅期内可玩；领取窗口到月底。",
+  "platforms": [
+    "PlayStation"
+  ],
+  "fetchedAt": "2026-11-29T14:10:04Z",
+  "counts": {
+    "posts": 10,
+    "matched": 2,
+    "games": 6
+  },
+  "newest": "2026-11-25T16:30:15Z",
+  "outdated": false,
+  "posts": [
+    {
+      "title": "PlayStation Plus Monthly Games for December: Tony Hawk’s Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
+      "link": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/",
+      "published": "Wed, 25 Nov 2026 16:30:15 +0000",
+      "publishedAt": "2026-11-25T16:30:15Z",
+      "month": "December",
+      "games": [
+        "Tony Hawk’s Pro Skater 3+4",
+        "Dragon Ball Xenoverse 2",
+        "Amnesia: The Bunker"
+      ]
+    },
+    {
+      "title": "PlayStation Plus Monthly Games for October: F1 25, Hunt: Showdown 1896, Earth Defense Force: World Brothers 2",
+      "link": "https://blog.playstation.com/2026/09/30/playstation-plus-monthly-games-for-october-f1-25-hunt-showdown-1896-earth-defense-force-world-brothers-2/",
+      "published": "Wed, 30 Sep 2026 15:30:30 +0000",
+      "publishedAt": "2026-09-30T15:30:30Z",
+      "month": "October",
+      "games": [
+        "F1 25",
+        "Hunt: Showdown 1896",
+        "Earth Defense Force: World Brothers 2"
+      ]
+    }
+  ]
+}

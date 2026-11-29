@@ -1,0 +1,31 @@
+{
+  "source": "xbox",
+  "kind": "announcement",
+  "feed": "https://news.xbox.com/en-us/feed/",
+  "label": "Xbox free play days",
+  "note": "限时免费试玩，不是永久拥有；通常周四到周日。",
+  "platforms": [
+    "Xbox"
+  ],
+  "fetchedAt": "2026-11-29T14:10:12Z",
+  "counts": {
+    "posts": 10,
+    "matched": 1,
+    "games": 2
+  },
+  "newest": "2026-11-26T16:00:00Z",
+  "outdated": false,
+  "posts": [
+    {
+      "title": "Free Play Days – Warhammer 40,000: Mechanicus and Little Rocket Lab",
+      "link": "https://news.xbox.com/en-us/2026/11/26/free-play-days-11-26-2026/",
+      "published": "Thu, 26 Nov 2026 16:00:00 +0000",
+      "publishedAt": "2026-11-26T16:00:00Z",
+      "month": null,
+      "games": [
+        "Warhammer 40,000: Mechanicus",
+        "Little Rocket Lab"
+      ]
+    }
+  ]
+}

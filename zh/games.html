@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>游戏库 — 免费游戏雷达</title>
+  <meta name="description" content="浏览雷达上的每一款免费游戏，按类型、平台、获取方式和热度筛选，覆盖 PC、PlayStation、Xbox、Switch 与手机。">
+  <meta name="theme-color" content="#06080b">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="免费游戏雷达">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:title" content="游戏库 — 免费游戏雷达">
+  <meta property="og:description" content="浏览雷达上的每一款免费游戏，按类型、平台、获取方式和热度筛选，覆盖 PC、PlayStation、Xbox、Switch 与手机。">
+  <meta property="og:url" content="/zh/games.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <link rel="canonical" href="/zh/games.html">
+  <link rel="alternate" hreflang="en" href="/games.html">
+  <link rel="alternate" hreflang="zh-Hans" href="/zh/games.html">
+  <link rel="alternate" hreflang="x-default" href="/games.html">
+</head>
+<body data-page="library" data-base="../">
+  <a class="skip-link" href="#main">跳到正文</a>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6"></path><path d="M20 4 10 14"></path><path d="M18 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"></path></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"></path></symbol>
+    <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><circle cx="12" cy="12" r="4.5"></circle><path d="M12 12 19 6"></path><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"></circle></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M18 6l-2.5 2.5M8.5 15.5 6 18"></path></symbol>
+    <symbol id="i-controller" viewBox="0 0 24 24"><path d="M7 8h10a4 4 0 0 1 3.9 4.9l-.8 4a3 3 0 0 1-5.2 1.3L13.5 17h-3l-1.4 1.2A3 3 0 0 1 3.9 16.9l-.8-4A4 4 0 0 1 7 8Z"></path><path d="M8 11v3M6.5 12.5h3M16 12h.01M18 13.5h.01"></path></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html" aria-label="免费游戏雷达 — 首页">
+        <svg class="brand__mark" aria-hidden="true"><use href="#i-radar"></use></svg>
+        <span class="brand__text">免费游戏<em>雷达</em></span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="主导航">
+        <a href="../index.html">发现</a>
+        <a href="../games.html" aria-current="page">游戏库</a>
+        <a href="../index.html#rankings">排行</a>
+        <a href="../about.html">关于</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" type="button" data-search-trigger aria-label="搜索游戏">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        </button>
+        <a class="lang-switch" href="../games.html" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+        <a class="btn btn--primary btn--sm header-cta" href="../games.html">浏览游戏</a>
+        <button class="menu-btn" type="button" aria-controls="siteNav" aria-expanded="false" aria-label="打开菜单">
+          <svg class="icon icon--menu" aria-hidden="true"><use href="#i-menu"></use></svg>
+          <svg class="icon icon--close" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container page-hero__inner">
+        <div>
+          <p class="eyebrow">游戏库 <span class="eyebrow__divider">/</span> 更新于 <span id="libraryUpdated">2026年11月28日</span></p>
+          <h1>所有免费游戏，<br><span class="accent">一座雷达。</span></h1>
+          <p class="page-hero__lede">下面每一款都能不先付钱就开始玩。用筛选按获取方式、类型、平台或雷达分缩小范围。</p>
+        </div>
+        <div class="page-hero__stat">
+          <span id="libraryTotal">33</span>
+          <p>款游戏在雷达上</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--library">
+      <div class="container">
+        <div class="filter-panel filter-panel--library" id="filterPanel">
+          <div class="filter-panel__top">
+            <div class="filter-search">
+              <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+              <label class="sr-only" for="librarySearch">筛选游戏</label>
+              <input id="librarySearch" type="search" placeholder="按名称、类型或开发商筛…" autocomplete="off">
+            </div>
+            <div class="filter-selects">
+              <label class="select-wrap">
+                <span>热度</span>
+                <select id="popularityFilter">
+                  <option value="0">不限分数</option>
+                  <option value="90">90+ · 火热</option>
+                  <option value="80">80+ · 强劲</option>
+                  <option value="70">70+ · 上升中</option>
+                </select>
+              </label>
+              <label class="select-wrap">
+                <span>排序</span>
+                <select id="sortFilter">
+                  <option value="popular">热度</option>
+                  <option value="newest">最近收录</option>
+                  <option value="release">发售年份</option>
+                  <option value="az">A–Z</option>
+                </select>
+              </label>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-row__label">获取方式</span>
+            <div class="segmented" id="freeTypeFilter" role="group" aria-label="免费获取方式">
+              <button type="button" class="is-active" data-free-type="all">全部</button>
+              <button type="button" data-free-type="Free to Play">免费游玩</button>
+              <button type="button" data-free-type="Free to Keep">免费拥有</button>
+            </div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-row__label">类型</span>
+            <div class="chip-row" id="genreChips" role="group" aria-label="按类型筛选"></div>
+          </div>
+
+          <div class="filter-row">
+            <span class="filter-row__label">平台</span>
+            <div class="chip-row" id="platformChips" role="group" aria-label="按平台筛选"></div>
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <p id="resultCount" aria-live="polite">正在加载游戏…</p>
+          <button type="button" class="text-btn" id="resetFilters">重置筛选</button>
+        </div>
+
+        <div class="game-grid game-grid--library" id="gameGrid"></div>
+
+        <div class="empty-state" id="emptyState" hidden>
+          <svg class="empty-state__icon" aria-hidden="true"><use href="#i-radar"></use></svg>
+          <h3>没有找到信号</h3>
+          <p>换个类型、平台，或者把搜索词放宽一点。</p>
+          <button type="button" class="btn btn--ghost" id="emptyReset">清除筛选</button>
+        </div>
+
+        <div class="load-more-wrap">
+          <button type="button" class="btn btn--ghost" id="loadMore">再看更多</button>
+        </div>
+
+        <div class="collection-links">
+          <div class="tag-block">
+            <h2>按类型浏览</h2>
+            <div class="tag-block__items"><a class="chip" href="genre/action-rpg.html">动作角色扮演</a><a class="chip" href="genre/adventure.html">冒险</a><a class="chip" href="genre/battle-royale.html">大逃杀</a><a class="chip" href="genre/card.html">卡牌</a><a class="chip" href="genre/hero-shooter.html">英雄射击</a><a class="chip" href="genre/mmorpg.html">大型多人在线</a><a class="chip" href="genre/moba.html">MOBA</a><a class="chip" href="genre/party.html">派对</a><a class="chip" href="genre/platformer.html">平台跳跃</a><a class="chip" href="genre/sandbox.html">沙盒</a><a class="chip" href="genre/shooter.html">射击</a><a class="chip" href="genre/simulation.html">模拟</a><a class="chip" href="genre/strategy.html">策略</a><a class="chip" href="genre/survival.html">生存</a></div>
+          </div>
+          <div class="tag-block">
+            <h2>按平台浏览</h2>
+            <div class="tag-block__items"><a class="chip" href="platform/pc.html">PC</a><a class="chip" href="platform/playstation.html">PlayStation</a><a class="chip" href="platform/xbox.html">Xbox</a><a class="chip" href="platform/switch.html">Switch</a><a class="chip" href="platform/mobile.html">手机</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="../index.html" aria-label="免费游戏雷达 — 首页">
+          <svg class="brand__mark" aria-hidden="true"><use href="#i-radar"></use></svg>
+          <span class="brand__text">免费游戏<em>雷达</em></span>
+        </a>
+        <p>只收那些不要钱的游戏。独立、人工挑选，为宁愿翻一翻也不想掏钱的玩家而建。</p>
+      </div>
+      <div class="footer-col">
+        <h2>浏览</h2>
+        <a href="../games.html">全部游戏</a>
+        <a href="../games.html?free=Free%20to%20Play">免费游玩</a>
+        <a href="../games.html?free=Free%20to%20Keep">免费拥有</a>
+        <a href="../games.html?sort=popular">评分最高</a>
+      </div>
+      <div class="footer-col">
+        <h2>平台</h2>
+        <a href="../platform/pc.html">PC</a>
+        <a href="../platform/playstation.html">PlayStation</a>
+        <a href="../platform/xbox.html">Xbox</a>
+        <a href="../platform/switch.html">Switch</a>
+        <a href="../platform/mobile.html">手机</a>
+      </div>
+      <div class="footer-col">
+        <h2>关于</h2>
+        <a href="../about.html">这是什么</a>
+        <a href="../about.html#selection">我们怎么挑游戏</a>
+        <a href="../about.html#data">数据与来源</a>
+        <a href="../about.html#contact">联系</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 免费游戏雷达。游戏名称与商标归各自所有者。</p>
+      <p class="mono">无付费收录 · 无需注册</p>
+    </div>
+  </footer>
+
+  <script src="../assets/app.js" defer></script>
+</body>
+</html>

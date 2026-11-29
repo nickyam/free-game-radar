@@ -1,0 +1,20 @@
+{
+  "name": "Free Game Radar",
+  "short_name": "FGR",
+  "description": "Discover free-to-play and free-to-keep games across PC, console, and mobile.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#06080b",
+  "theme_color": "#06080b",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
