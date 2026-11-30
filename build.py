@@ -1964,6 +1964,12 @@ def about_page(lang: str, site_url: str) -> str:
         f'<li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> {esc(T(lang, f"about.check{i}"))}</li>'
         for i in range(1, 5)
     )
+    # Optional note under the address. Empty in both trees on launch; keep the
+    # slot for a real reader-facing note, never for build-time boilerplate.
+    contact_note = i18n.STRINGS[lang].get("about.block4_note", "")
+    contact_note_html = (
+        f'<p class="muted">{esc(contact_note)}</p>' if contact_note else ""
+    )
     return page_open(lang, path, "about", head) + f"""  <main id="main">
     <section class="page-hero page-hero--about">
       <div class="container">
@@ -2000,7 +2006,7 @@ def about_page(lang: str, site_url: str) -> str:
         <article class="about-block" id="contact">
           <h2>{esc(T(lang, 'about.block4_h'))}</h2>
           <p>{T(lang, 'about.block4_p1_html')}</p>
-          <p class="muted">{esc(T(lang, 'about.block4_note'))}</p>
+          {contact_note_html}
         </article>
       </div>
     </section>

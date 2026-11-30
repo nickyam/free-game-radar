@@ -44,7 +44,7 @@
       monthDay: (day, month) => `${day} ${month}`,
       loadFailed: 'Could not load the game library.',
       offlineTitle: 'The radar is offline',
-      offlineCopy: 'Serve this folder over HTTP (for example <code>python3 -m http.server</code>) so the browser can read <code>data/games.json</code>.',
+      offlineCopy: 'Check your connection and refresh the page. If it still will not load, come back later.',
       recently: 'Recently',
       brand: 'Free Game Radar'
     },
@@ -73,7 +73,7 @@
       monthDay: (day, month) => `${Number(month) + 1}月${day}日`,
       loadFailed: '游戏库加载失败。',
       offlineTitle: '雷达离线',
-      offlineCopy: '请用 HTTP 打开这个目录（例如 <code>python3 -m http.server</code>），浏览器才能读取 <code>data/games.json</code>。',
+      offlineCopy: '请检查网络后刷新页面；如果还是打不开，稍后再来。',
       recently: '最近',
       brand: '免费游戏雷达'
     }
