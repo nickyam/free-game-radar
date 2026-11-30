@@ -115,13 +115,21 @@ SPRITE = """  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hi
         <polygon points="0,-1 0.225,-0.309 0.951,-0.309 0.363,0.118 0.588,0.809 0,0.382 -0.588,0.809 -0.363,0.118 -0.951,-0.309 -0.225,-0.309" fill="#ffde00" transform="translate(10 9) scale(1.1)"></polygon>
       </g>
     </symbol>
-    <symbol id="flag-gb" viewBox="0 0 30 20">
+    <symbol id="flag-us" viewBox="0 0 30 20">
       <g clip-path="url(#flag-shape)">
-        <rect width="30" height="20" fill="#012169"></rect>
-        <path d="M0 0 30 20M30 0 0 20" stroke="#fff" stroke-width="5"></path>
-        <path d="M0 0 30 20M30 0 0 20" stroke="#c8102e" stroke-width="2"></path>
-        <path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6.5"></path>
-        <path d="M15 0V20M0 10H30" stroke="#c8102e" stroke-width="4"></path>
+        <rect width="30" height="20" fill="#fff"></rect>
+        <rect y="0" width="30" height="1.5385" fill="#b22234"></rect>
+        <rect y="3.0769" width="30" height="1.5385" fill="#b22234"></rect>
+        <rect y="6.1538" width="30" height="1.5385" fill="#b22234"></rect>
+        <rect y="9.2308" width="30" height="1.5385" fill="#b22234"></rect>
+        <rect y="12.3077" width="30" height="1.5385" fill="#b22234"></rect>
+        <rect y="15.3846" width="30" height="1.5385" fill="#b22234"></rect>
+        <rect y="18.4615" width="30" height="1.5385" fill="#b22234"></rect>
+        <rect width="12" height="10.7692" fill="#3c3b6e"></rect>
+        <circle cx="2" cy="1.6" r="0.6" fill="#fff"></circle><circle cx="6" cy="1.6" r="0.6" fill="#fff"></circle><circle cx="10" cy="1.6" r="0.6" fill="#fff"></circle>
+        <circle cx="2" cy="4.4" r="0.6" fill="#fff"></circle><circle cx="6" cy="4.4" r="0.6" fill="#fff"></circle><circle cx="10" cy="4.4" r="0.6" fill="#fff"></circle>
+        <circle cx="2" cy="7.2" r="0.6" fill="#fff"></circle><circle cx="6" cy="7.2" r="0.6" fill="#fff"></circle><circle cx="10" cy="7.2" r="0.6" fill="#fff"></circle>
+        <circle cx="2" cy="9.6" r="0.6" fill="#fff"></circle><circle cx="6" cy="9.6" r="0.6" fill="#fff"></circle><circle cx="10" cy="9.6" r="0.6" fill="#fff"></circle>
       </g>
     </symbol>
   </svg>"""
@@ -192,7 +200,7 @@ def lang_switch_html(lang: str, base: str, path: str) -> str:
     the real language, so screen readers and hover still say what the link does.
     """
     other = "zh" if lang == "en" else "en"
-    flag = "flag-cn" if other == "zh" else "flag-gb"
+    flag = "flag-cn" if other == "zh" else "flag-us"
     return (
         f'<a class="lang-switch" href="{esc(alt_href(base, path, other))}" '
         f'hreflang="{i18n.LANG_TAG[other]}" lang="{i18n.LANG_TAG[other]}" '
