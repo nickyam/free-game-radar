@@ -120,10 +120,29 @@ def lang_base(lang: str, depth: int) -> str:
     return "../" * (depth + (1 if i18n.LANG_DIR[lang] else 0))
 
 
+def page_url(path: str) -> str:
+    """The URL a built page is actually served at: extension-less.
+
+    Cloudflare Pages answers /about.html with a 308 to /about, and /index.html
+    with a 308 to its folder, so a canonical or sitemap entry that keeps the .html
+    points at a redirect of itself. Files on disk keep their .html name — that is
+    what makes `python3 -m http.server` and file:// work for local preview — but
+    every URL handed to a crawler drops it.
+    """
+    if path == "index.html":
+        return ""
+    if path.endswith("/index.html"):
+        return path[: -len("index.html")]
+    return path[: -len(".html")] if path.endswith(".html") else path
+
+
 def site_path(lang: str, path: str) -> str:
-    """Root-relative URL, e.g. '/zh/game/x.html'. Used for canonical + hreflang."""
+    """Root-relative URL, e.g. '/zh/game/x'. Used for canonical + hreflang."""
     prefix = i18n.LANG_DIR[lang]
-    return f"/{prefix}/{path}" if prefix else f"/{path}"
+    page = page_url(path)
+    if not prefix:
+        return f"/{page}"
+    return f"/{prefix}/{page}" if page else f"/{prefix}/"
 
 
 def manifest_href(lang: str, base: str) -> str:

@@ -53,16 +53,17 @@ free-game-radar/
 
 ## How the two languages fit together
 
-- **English keeps the URLs.** `/`, `/games.html`, `/game/hades.html` are all unchanged, so the original tree never moves and nothing already indexed breaks.
-- **Chinese is a mirror at `/zh/`** — `/zh/`, `/zh/games.html`, `/zh/game/hades.html`. Both trees are generated from the same records, so a game can never exist in one language and not the other.
+- **English keeps the URLs.** `/`, `/games`, `/game/hades` are the same tree as before, so nothing already indexed moves.
+- **Chinese is a mirror at `/zh/`** — `/zh/`, `/zh/games`, `/zh/game/hades`. Both trees are generated from the same records, so a game can never exist in one language and not the other.
+- **Files end in `.html`; the URLs a crawler sees do not.** Cloudflare Pages answers `/about.html` with a 308 to `/about` — a platform default, not a setting — so a canonical or sitemap entry that keeps the extension points at a redirect of itself. `page_url()` drops the suffix (and collapses `index.html` to its folder) for canonical, hreflang, `og:url`, JSON-LD and the sitemap; the `href`s in the markup keep it, which is what makes `python3 -m http.server` and `file://` work for local preview. The cost is one 308 per internal click, cached by the browser after the first; every crawler-facing URL answers 200 directly.
 - **Every page declares both**, in the markup, not in JavaScript:
 
   ```html
   <html lang="zh-Hans">
-  <link rel="canonical" href="/zh/game/bread-and-fred.html">
-  <link rel="alternate" hreflang="en" href="/game/bread-and-fred.html">
-  <link rel="alternate" hreflang="zh-Hans" href="/zh/game/bread-and-fred.html">
-  <link rel="alternate" hreflang="x-default" href="/game/bread-and-fred.html">
+  <link rel="canonical" href="/zh/game/bread-and-fred">
+  <link rel="alternate" hreflang="en" href="/game/bread-and-fred">
+  <link rel="alternate" hreflang="zh-Hans" href="/zh/game/bread-and-fred">
+  <link rel="alternate" hreflang="x-default" href="/game/bread-and-fred">
   ```
 
   `x-default` points at English, because that is the tree with the stable, oldest URLs. `<html lang>` and `og:locale` follow suit, and `VideoGame`/`CollectionPage` JSON-LD carries `inLanguage`.

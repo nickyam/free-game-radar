@@ -2,991 +2,991 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://free-game-radar.pages.dev/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/index.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/index.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/index.html"/>
+    <loc>https://free-game-radar.pages.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/index.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/index.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/index.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/games.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/games.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/games.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/games.html"/>
+    <loc>https://free-game-radar.pages.dev/games</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/games"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/games"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/games"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/games.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/games.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/games.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/games.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/games</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/games"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/games"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/games"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/about.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/about.html"/>
+    <loc>https://free-game-radar.pages.dev/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/about"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/about.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/about.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/about.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/about.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/about</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/about"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/about"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/about"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/action-rpg.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/action-rpg.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/action-rpg.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/action-rpg.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/action-rpg</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/action-rpg"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/action-rpg"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/action-rpg"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/action-rpg.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/action-rpg.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/action-rpg.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/action-rpg.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/action-rpg</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/action-rpg"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/action-rpg"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/action-rpg"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/adventure.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/adventure.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/adventure.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/adventure.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/adventure</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/adventure"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/adventure"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/adventure"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/adventure.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/adventure.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/adventure.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/adventure.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/adventure</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/adventure"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/adventure"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/adventure"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/battle-royale.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/battle-royale.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/battle-royale.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/battle-royale.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/battle-royale</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/battle-royale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/battle-royale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/battle-royale"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/battle-royale.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/battle-royale.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/battle-royale.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/battle-royale.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/battle-royale</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/battle-royale"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/battle-royale"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/battle-royale"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/card.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/card.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/card.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/card.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/card</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/card"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/card"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/card"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/card.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/card.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/card.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/card.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/card</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/card"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/card"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/card"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/hero-shooter.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/hero-shooter.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/hero-shooter.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/hero-shooter.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/hero-shooter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/hero-shooter"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/hero-shooter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/hero-shooter"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/hero-shooter.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/hero-shooter.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/hero-shooter.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/hero-shooter.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/hero-shooter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/hero-shooter"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/hero-shooter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/hero-shooter"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/mmorpg.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/mmorpg.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/mmorpg.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/mmorpg.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/mmorpg</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/mmorpg"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/mmorpg"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/mmorpg"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/mmorpg.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/mmorpg.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/mmorpg.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/mmorpg.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/mmorpg</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/mmorpg"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/mmorpg"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/mmorpg"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/moba.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/moba.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/moba.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/moba.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/moba</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/moba"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/moba"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/moba"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/moba.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/moba.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/moba.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/moba.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/moba</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/moba"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/moba"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/moba"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/party.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/party.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/party.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/party.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/party</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/party"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/party"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/party"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/party.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/party.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/party.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/party.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/party</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/party"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/party"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/party"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/platformer.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/platformer.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/platformer.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/platformer.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/platformer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/platformer"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/platformer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/platformer"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/platformer.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/platformer.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/platformer.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/platformer.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/platformer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/platformer"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/platformer"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/platformer"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/sandbox.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/sandbox.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/sandbox.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/sandbox.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/sandbox</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/sandbox"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/sandbox"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/sandbox"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/sandbox.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/sandbox.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/sandbox.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/sandbox.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/sandbox</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/sandbox"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/sandbox"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/sandbox"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/shooter.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/shooter.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/shooter.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/shooter.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/shooter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/shooter"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/shooter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/shooter"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/shooter.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/shooter.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/shooter.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/shooter.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/shooter</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/shooter"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/shooter"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/shooter"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/simulation.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/simulation.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/simulation.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/simulation.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/simulation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/simulation"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/simulation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/simulation"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/simulation.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/simulation.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/simulation.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/simulation.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/simulation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/simulation"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/simulation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/simulation"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/strategy.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/strategy.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/strategy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/strategy.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/strategy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/strategy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/strategy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/strategy"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/strategy.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/strategy.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/strategy.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/strategy.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/strategy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/strategy"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/strategy"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/strategy"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/genre/survival.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/survival.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/survival.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/survival.html"/>
+    <loc>https://free-game-radar.pages.dev/genre/survival</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/survival"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/survival"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/survival"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/genre/survival.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/survival.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/survival.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/survival.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/genre/survival</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/genre/survival"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/genre/survival"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/genre/survival"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/platform/pc.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/pc.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/pc.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/pc.html"/>
+    <loc>https://free-game-radar.pages.dev/platform/pc</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/pc"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/pc"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/pc"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/platform/pc.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/pc.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/pc.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/pc.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/platform/pc</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/pc"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/pc"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/pc"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/platform/playstation.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/playstation.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/playstation.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/playstation.html"/>
+    <loc>https://free-game-radar.pages.dev/platform/playstation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/playstation"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/playstation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/playstation"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/platform/playstation.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/playstation.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/playstation.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/playstation.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/platform/playstation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/playstation"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/playstation"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/playstation"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/platform/xbox.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/xbox.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/xbox.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/xbox.html"/>
+    <loc>https://free-game-radar.pages.dev/platform/xbox</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/xbox"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/xbox"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/xbox"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/platform/xbox.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/xbox.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/xbox.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/xbox.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/platform/xbox</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/xbox"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/xbox"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/xbox"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/platform/switch.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/switch.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/switch.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/switch.html"/>
+    <loc>https://free-game-radar.pages.dev/platform/switch</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/switch"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/switch"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/switch"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/platform/switch.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/switch.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/switch.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/switch.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/platform/switch</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/switch"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/switch"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/switch"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/platform/mobile.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/mobile.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/mobile.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/mobile.html"/>
+    <loc>https://free-game-radar.pages.dev/platform/mobile</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/mobile"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/mobile"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/mobile"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/platform/mobile.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/mobile.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/mobile.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/mobile.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/platform/mobile</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/platform/mobile"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/platform/mobile"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/platform/mobile"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/fortnite.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/fortnite.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/fortnite.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/fortnite.html"/>
+    <loc>https://free-game-radar.pages.dev/game/fortnite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/fortnite"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/fortnite"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/fortnite"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/fortnite.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/fortnite.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/fortnite.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/fortnite.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/fortnite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/fortnite"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/fortnite"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/fortnite"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/warframe.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/warframe.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/warframe.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/warframe.html"/>
+    <loc>https://free-game-radar.pages.dev/game/warframe</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/warframe"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/warframe"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/warframe"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/warframe.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/warframe.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/warframe.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/warframe.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/warframe</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/warframe"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/warframe"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/warframe"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/genshin-impact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/genshin-impact.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/genshin-impact.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/genshin-impact.html"/>
+    <loc>https://free-game-radar.pages.dev/game/genshin-impact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/genshin-impact"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/genshin-impact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/genshin-impact"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/genshin-impact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/genshin-impact.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/genshin-impact.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/genshin-impact.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/genshin-impact</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/genshin-impact"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/genshin-impact"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/genshin-impact"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/counter-strike-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/counter-strike-2.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/counter-strike-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/counter-strike-2.html"/>
+    <loc>https://free-game-radar.pages.dev/game/counter-strike-2</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/counter-strike-2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/counter-strike-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/counter-strike-2"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/counter-strike-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/counter-strike-2.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/counter-strike-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/counter-strike-2.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/counter-strike-2</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/counter-strike-2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/counter-strike-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/counter-strike-2"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/apex-legends.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/apex-legends.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/apex-legends.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/apex-legends.html"/>
+    <loc>https://free-game-radar.pages.dev/game/apex-legends</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/apex-legends"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/apex-legends"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/apex-legends"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/apex-legends.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/apex-legends.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/apex-legends.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/apex-legends.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/apex-legends</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/apex-legends"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/apex-legends"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/apex-legends"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/destiny-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/destiny-2.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/destiny-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/destiny-2.html"/>
+    <loc>https://free-game-radar.pages.dev/game/destiny-2</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/destiny-2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/destiny-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/destiny-2"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/destiny-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/destiny-2.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/destiny-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/destiny-2.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/destiny-2</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/destiny-2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/destiny-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/destiny-2"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/path-of-exile.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/path-of-exile.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/path-of-exile.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/path-of-exile.html"/>
+    <loc>https://free-game-radar.pages.dev/game/path-of-exile</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/path-of-exile"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/path-of-exile"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/path-of-exile"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/path-of-exile.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/path-of-exile.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/path-of-exile.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/path-of-exile.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/path-of-exile</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/path-of-exile"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/path-of-exile"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/path-of-exile"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/rocket-league.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/rocket-league.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/rocket-league.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/rocket-league.html"/>
+    <loc>https://free-game-radar.pages.dev/game/rocket-league</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/rocket-league"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/rocket-league"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/rocket-league"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/rocket-league.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/rocket-league.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/rocket-league.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/rocket-league.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/rocket-league</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/rocket-league"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/rocket-league"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/rocket-league"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/fall-guys.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/fall-guys.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/fall-guys.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/fall-guys.html"/>
+    <loc>https://free-game-radar.pages.dev/game/fall-guys</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/fall-guys"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/fall-guys"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/fall-guys"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/fall-guys.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/fall-guys.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/fall-guys.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/fall-guys.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/fall-guys</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/fall-guys"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/fall-guys"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/fall-guys"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/overwatch-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/overwatch-2.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/overwatch-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/overwatch-2.html"/>
+    <loc>https://free-game-radar.pages.dev/game/overwatch-2</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/overwatch-2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/overwatch-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/overwatch-2"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/overwatch-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/overwatch-2.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/overwatch-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/overwatch-2.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/overwatch-2</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/overwatch-2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/overwatch-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/overwatch-2"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/marvel-rivals.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/marvel-rivals.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/marvel-rivals.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/marvel-rivals.html"/>
+    <loc>https://free-game-radar.pages.dev/game/marvel-rivals</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/marvel-rivals"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/marvel-rivals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/marvel-rivals"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/marvel-rivals.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/marvel-rivals.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/marvel-rivals.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/marvel-rivals.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/marvel-rivals</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/marvel-rivals"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/marvel-rivals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/marvel-rivals"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/the-finals.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/the-finals.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/the-finals.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/the-finals.html"/>
+    <loc>https://free-game-radar.pages.dev/game/the-finals</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/the-finals"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/the-finals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/the-finals"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/the-finals.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/the-finals.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/the-finals.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/the-finals.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/the-finals</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/the-finals"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/the-finals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/the-finals"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/war-thunder.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/war-thunder.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/war-thunder.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/war-thunder.html"/>
+    <loc>https://free-game-radar.pages.dev/game/war-thunder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/war-thunder"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/war-thunder"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/war-thunder"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/war-thunder.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/war-thunder.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/war-thunder.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/war-thunder.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/war-thunder</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/war-thunder"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/war-thunder"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/war-thunder"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/albion-online.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/albion-online.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/albion-online.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/albion-online.html"/>
+    <loc>https://free-game-radar.pages.dev/game/albion-online</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/albion-online"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/albion-online"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/albion-online"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/albion-online.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/albion-online.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/albion-online.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/albion-online.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/albion-online</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/albion-online"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/albion-online"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/albion-online"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/guild-wars-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/guild-wars-2.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/guild-wars-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/guild-wars-2.html"/>
+    <loc>https://free-game-radar.pages.dev/game/guild-wars-2</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/guild-wars-2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/guild-wars-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/guild-wars-2"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/guild-wars-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/guild-wars-2.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/guild-wars-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/guild-wars-2.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/guild-wars-2</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/guild-wars-2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/guild-wars-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/guild-wars-2"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/dota-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/dota-2.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/dota-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/dota-2.html"/>
+    <loc>https://free-game-radar.pages.dev/game/dota-2</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/dota-2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/dota-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/dota-2"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/dota-2.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/dota-2.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/dota-2.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/dota-2.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/dota-2</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/dota-2"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/dota-2"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/dota-2"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/league-of-legends.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/league-of-legends.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/league-of-legends.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/league-of-legends.html"/>
+    <loc>https://free-game-radar.pages.dev/game/league-of-legends</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/league-of-legends"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/league-of-legends"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/league-of-legends"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/league-of-legends.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/league-of-legends.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/league-of-legends.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/league-of-legends.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/league-of-legends</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/league-of-legends"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/league-of-legends"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/league-of-legends"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/valorant.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/valorant.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/valorant.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/valorant.html"/>
+    <loc>https://free-game-radar.pages.dev/game/valorant</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/valorant"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/valorant"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/valorant"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/valorant.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/valorant.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/valorant.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/valorant.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/valorant</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/valorant"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/valorant"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/valorant"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/pubg-battlegrounds.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/pubg-battlegrounds.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/pubg-battlegrounds.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/pubg-battlegrounds.html"/>
+    <loc>https://free-game-radar.pages.dev/game/pubg-battlegrounds</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/pubg-battlegrounds"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/pubg-battlegrounds"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/pubg-battlegrounds"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/pubg-battlegrounds.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/pubg-battlegrounds.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/pubg-battlegrounds.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/pubg-battlegrounds.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/pubg-battlegrounds</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/pubg-battlegrounds"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/pubg-battlegrounds"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/pubg-battlegrounds"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/hearthstone.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/hearthstone.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/hearthstone.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/hearthstone.html"/>
+    <loc>https://free-game-radar.pages.dev/game/hearthstone</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/hearthstone"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/hearthstone"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/hearthstone"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/hearthstone.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/hearthstone.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/hearthstone.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/hearthstone.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/hearthstone</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/hearthstone"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/hearthstone"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/hearthstone"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/teamfight-tactics.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/teamfight-tactics.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/teamfight-tactics.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/teamfight-tactics.html"/>
+    <loc>https://free-game-radar.pages.dev/game/teamfight-tactics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/teamfight-tactics"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/teamfight-tactics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/teamfight-tactics"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/teamfight-tactics.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/teamfight-tactics.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/teamfight-tactics.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/teamfight-tactics.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/teamfight-tactics</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/teamfight-tactics"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/teamfight-tactics"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/teamfight-tactics"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/wuthering-waves.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/wuthering-waves.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/wuthering-waves.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/wuthering-waves.html"/>
+    <loc>https://free-game-radar.pages.dev/game/wuthering-waves</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/wuthering-waves"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/wuthering-waves"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/wuthering-waves"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/wuthering-waves.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/wuthering-waves.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/wuthering-waves.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/wuthering-waves.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/wuthering-waves</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/wuthering-waves"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/wuthering-waves"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/wuthering-waves"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/zenless-zone-zero.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/zenless-zone-zero.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/zenless-zone-zero.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/zenless-zone-zero.html"/>
+    <loc>https://free-game-radar.pages.dev/game/zenless-zone-zero</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/zenless-zone-zero"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/zenless-zone-zero"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/zenless-zone-zero"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/zenless-zone-zero.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/zenless-zone-zero.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/zenless-zone-zero.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/zenless-zone-zero.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/zenless-zone-zero</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/zenless-zone-zero"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/zenless-zone-zero"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/zenless-zone-zero"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/once-human.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/once-human.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/once-human.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/once-human.html"/>
+    <loc>https://free-game-radar.pages.dev/game/once-human</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/once-human"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/once-human"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/once-human"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/once-human.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/once-human.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/once-human.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/once-human.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/once-human</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/once-human"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/once-human"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/once-human"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/0-ad.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/0-ad.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/0-ad.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/0-ad.html"/>
+    <loc>https://free-game-radar.pages.dev/game/0-ad</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/0-ad"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/0-ad"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/0-ad"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/0-ad.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/0-ad.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/0-ad.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/0-ad.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/0-ad</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/0-ad"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/0-ad"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/0-ad"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/openttd.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/openttd.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/openttd.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/openttd.html"/>
+    <loc>https://free-game-radar.pages.dev/game/openttd</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/openttd"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/openttd"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/openttd"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/openttd.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/openttd.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/openttd.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/openttd.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/openttd</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/openttd"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/openttd"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/openttd"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/cave-story.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/cave-story.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/cave-story.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/cave-story.html"/>
+    <loc>https://free-game-radar.pages.dev/game/cave-story</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/cave-story"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/cave-story"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/cave-story"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/cave-story.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/cave-story.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/cave-story.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/cave-story.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/cave-story</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/cave-story"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/cave-story"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/cave-story"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/doki-doki-literature-club.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/doki-doki-literature-club.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/doki-doki-literature-club.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/doki-doki-literature-club.html"/>
+    <loc>https://free-game-radar.pages.dev/game/doki-doki-literature-club</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/doki-doki-literature-club"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/doki-doki-literature-club"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/doki-doki-literature-club"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/doki-doki-literature-club.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/doki-doki-literature-club.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/doki-doki-literature-club.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/doki-doki-literature-club.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/doki-doki-literature-club</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/doki-doki-literature-club"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/doki-doki-literature-club"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/doki-doki-literature-club"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/astros-playroom.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/astros-playroom.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/astros-playroom.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/astros-playroom.html"/>
+    <loc>https://free-game-radar.pages.dev/game/astros-playroom</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/astros-playroom"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/astros-playroom"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/astros-playroom"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/astros-playroom.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/astros-playroom.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/astros-playroom.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/astros-playroom.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/astros-playroom</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/astros-playroom"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/astros-playroom"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/astros-playroom"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/pokemon-unite.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/pokemon-unite.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/pokemon-unite.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/pokemon-unite.html"/>
+    <loc>https://free-game-radar.pages.dev/game/pokemon-unite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/pokemon-unite"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/pokemon-unite"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/pokemon-unite"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/pokemon-unite.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/pokemon-unite.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/pokemon-unite.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/pokemon-unite.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/pokemon-unite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/pokemon-unite"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/pokemon-unite"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/pokemon-unite"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/brawl-stars.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/brawl-stars.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/brawl-stars.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/brawl-stars.html"/>
+    <loc>https://free-game-radar.pages.dev/game/brawl-stars</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/brawl-stars"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/brawl-stars"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/brawl-stars"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/brawl-stars.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/brawl-stars.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/brawl-stars.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/brawl-stars.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/brawl-stars</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/brawl-stars"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/brawl-stars"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/brawl-stars"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/call-of-duty-mobile.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/call-of-duty-mobile.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/call-of-duty-mobile.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/call-of-duty-mobile.html"/>
+    <loc>https://free-game-radar.pages.dev/game/call-of-duty-mobile</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/call-of-duty-mobile"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/call-of-duty-mobile"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/call-of-duty-mobile"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/call-of-duty-mobile.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/call-of-duty-mobile.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/call-of-duty-mobile.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/call-of-duty-mobile.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/call-of-duty-mobile</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/call-of-duty-mobile"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/call-of-duty-mobile"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/call-of-duty-mobile"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/game/bread-and-fred.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/bread-and-fred.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/bread-and-fred.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/bread-and-fred.html"/>
+    <loc>https://free-game-radar.pages.dev/game/bread-and-fred</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/bread-and-fred"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/bread-and-fred"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/bread-and-fred"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://free-game-radar.pages.dev/zh/game/bread-and-fred.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/bread-and-fred.html"/>
-    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/bread-and-fred.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/bread-and-fred.html"/>
+    <loc>https://free-game-radar.pages.dev/zh/game/bread-and-fred</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://free-game-radar.pages.dev/game/bread-and-fred"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://free-game-radar.pages.dev/zh/game/bread-and-fred"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://free-game-radar.pages.dev/game/bread-and-fred"/>
     <lastmod>2026-11-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
