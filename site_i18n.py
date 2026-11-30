@@ -22,7 +22,8 @@ DEFAULT_LANG = "en"
 # the right glyph forms and hreflang stays unambiguous.
 LANG_TAG = {"en": "en", "zh": "zh-Hans"}
 LANG_NAME = {"en": "English", "zh": "中文"}
-LANG_SWITCH_TEXT = {"en": "中文", "zh": "EN"}
+# The switcher shows a flag, not a word: LANG_SWITCH_LABEL is its access name
+# and tooltip (and the only place the target language is spelled out).
 LANG_SWITCH_LABEL = {"en": "Switch to Chinese", "zh": "Switch to English"}
 OG_LOCALE = {"en": "en_US", "zh": "zh_CN"}
 # Sub-directory each language lives in, relative to the site root.

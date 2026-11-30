@@ -2691,26 +2691,33 @@ a.badge:hover {
 /* Sits between the search icon and the primary CTA. Small, outlined, and
    labelled in the language it switches to, which is the only label that makes
    sense to a reader who cannot read the current one. */
+/* The toggle shows the *other* language's flag instead of a word: one glyph
+   reads the same in both trees, and it is narrow enough to leave the header
+   breathing room at 390 px. The spoken name lives in aria-label / title. */
 .lang-switch {
   display: inline-flex;
   align-items: center;
-  height: 34px;
-  padding: 0 12px;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 36px;
+  height: 36px;
+  padding: 0;
   border: 1px solid var(--line-strong);
   border-radius: 999px;
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 11px;
-  letter-spacing: 0.08em;
   text-decoration: none;
-  white-space: nowrap;
-  transition: color 0.18s ease, border-color 0.18s ease;
+  transition: border-color 0.18s ease, transform 0.18s ease;
+}
+
+.lang-switch__flag {
+  display: block;
+  width: 21px;
+  height: 14px;
 }
 
 .lang-switch:hover,
 .lang-switch:focus-visible {
   border-color: var(--lime-line);
-  color: var(--text);
+  transform: translateY(-1px);
 }
 
 /* Latin keeps the system UI stack; hanzi falls through to a real CJK face
@@ -2761,9 +2768,13 @@ html[lang="zh-Hans"] .manifesto p {
 
 @media (max-width: 560px) {
   .lang-switch {
-    height: 30px;
-    padding: 0 9px;
-    font-size: 10px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .lang-switch__flag {
+    width: 22px;
+    height: 15px;
   }
 }
 
